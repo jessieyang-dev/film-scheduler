@@ -1,0 +1,139 @@
+{
+  "id": "tfai-2026-may",
+  "name": "國家影視聽中心 2026 五月",
+  "venue": "國家影視聽中心",
+  "year": 2026,
+  "month": 5,
+  "movies": [
+    {
+      "title": "開放式（沒）關係",
+      "runtime": 96,
+      "sessions": [
+        { "datetime": "2026-05-17T16:50", "venue": "大影格" },
+        { "datetime": "2026-05-30T14:00", "venue": "大影格" }
+      ]
+    },
+    {
+      "title": "一個寶包三個爸",
+      "runtime": 106,
+      "sessions": [
+        { "datetime": "2026-05-16T14:00", "venue": "大影格" },
+        { "datetime": "2026-05-24T19:10", "venue": "大影格" },
+        { "datetime": "2026-05-31T16:40", "venue": "大影格" }
+      ]
+    },
+    {
+      "title": "落魄總裁住我家",
+      "runtime": 111,
+      "sessions": [
+        { "datetime": "2026-05-16T16:30", "venue": "大影格" },
+        { "datetime": "2026-05-23T19:10", "venue": "大影格" },
+        { "datetime": "2026-05-31T14:00", "venue": "大影格" }
+      ]
+    },
+    {
+      "title": "人生大當機",
+      "runtime": 95,
+      "sessions": [
+        { "datetime": "2026-05-23T14:00", "venue": "大影格" },
+        { "datetime": "2026-05-31T19:30", "venue": "大影格" }
+      ]
+    },
+    {
+      "title": "綠星人大鬧巴黎城",
+      "runtime": 99,
+      "sessions": [
+        { "datetime": "2026-05-17T14:00", "venue": "大影格" },
+        { "datetime": "2026-05-23T16:40", "venue": "大影格" }
+      ]
+    },
+    {
+      "title": "瘋狂亂",
+      "runtime": 113,
+      "sessions": [
+        { "datetime": "2026-05-16T19:10", "venue": "大影格" },
+        { "datetime": "2026-05-24T16:30", "venue": "大影格" },
+        { "datetime": "2026-05-30T16:20", "venue": "大影格" }
+      ]
+    },
+    {
+      "title": "不平凡的愛",
+      "runtime": 94,
+      "sessions": [
+        { "datetime": "2026-05-24T16:10", "venue": "小影格" },
+        { "datetime": "2026-05-30T17:00", "venue": "小影格" }
+      ]
+    },
+    {
+      "title": "愛染桂",
+      "runtime": 89,
+      "sessions": [
+        { "datetime": "2026-05-24T14:10", "venue": "大影格" },
+        { "datetime": "2026-05-30T19:20", "venue": "大影格" }
+      ]
+    },
+    {
+      "title": "天鵝湖公主芭比",
+      "runtime": 78,
+      "sessions": [
+        { "datetime": "2026-05-17T15:00", "venue": "小影格", "soldOut": true },
+        { "datetime": "2026-05-23T16:30", "venue": "小影格", "soldOut": true }
+      ]
+    },
+    {
+      "title": "真假公主芭比",
+      "runtime": 85,
+      "sessions": [
+        { "datetime": "2026-05-23T14:30", "venue": "小影格", "soldOut": true },
+        { "datetime": "2026-05-31T13:30", "venue": "小影格", "soldOut": true }
+      ]
+    },
+    {
+      "title": "香蕉天堂（數位修復版）",
+      "runtime": 148,
+      "sessions": [
+        { "datetime": "2026-05-17T18:50", "venue": "小影格" },
+        { "datetime": "2026-05-24T13:00", "venue": "小影格" },
+        { "datetime": "2026-05-31T15:30", "venue": "小影格" }
+      ]
+    },
+    {
+      "title": "死鳥",
+      "runtime": 83,
+      "sessions": [
+        { "datetime": "2026-05-06T15:20", "venue": "大影格" }
+      ]
+    },
+    {
+      "title": "人體新視界",
+      "runtime": 118,
+      "sessions": [
+        { "datetime": "2026-05-03T18:20", "venue": "大影格" },
+        { "datetime": "2026-05-10T18:30", "venue": "大影格" }
+      ]
+    },
+    {
+      "title": "懲罰公園",
+      "runtime": 91,
+      "sessions": [
+        { "datetime": "2026-05-09T19:40", "venue": "大影格" }
+      ]
+    },
+    {
+      "title": "矮人祭之歌",
+      "runtime": 60,
+      "sessions": [
+        { "datetime": "2026-05-08T13:00", "venue": "大影格" },
+        { "datetime": "2026-05-10T18:20", "venue": "小影格", "soldOut": true }
+      ]
+    },
+    {
+      "title": "鹿港反杜邦之後：一些社會運動工作者的畫像",
+      "runtime": 54,
+      "sessions": [
+        { "datetime": "2026-05-06T13:00", "venue": "大影格" },
+        { "datetime": "2026-05-09T20:20", "venue": "小影格", "soldOut": true }
+      ]
+    }
+  ]
+}

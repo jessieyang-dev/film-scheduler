@@ -1,0 +1,139 @@
+{
+    "id": "tfai-2026-jun",
+    "name": "國家影視聽中心 2026 六月",
+    "venue": "國家影視聽中心",
+    "year": 2026,
+    "month": 6,
+    "movies": [
+      {
+        "title": "父親的秘密 + 漂浮氣球",
+        "runtime": 108,
+        "sessions": [
+          { "datetime": "2026-06-07T15:30:00", "venue": "大影格" },
+          { "datetime": "2026-06-20T19:30:00", "venue": "大影格" },
+          { "datetime": "2026-06-28T14:00:00", "venue": "大影格" }
+        ]
+      },
+      {
+        "title": "該死的一天 + 默文卡拉",
+        "runtime": 116,
+        "sessions": [
+          { "datetime": "2026-06-06T16:30:00", "venue": "大影格" },
+          { "datetime": "2026-06-14T16:40:00", "venue": "大影格" },
+          { "datetime": "2026-06-28T19:20:00", "venue": "大影格" }
+        ]
+      },
+      {
+        "title": "凱文怎麼了",
+        "runtime": 112,
+        "sessions": [
+          { "datetime": "2026-06-12T19:30:00", "venue": "大影格" },
+          { "datetime": "2026-06-19T16:30:00", "venue": "大影格" },
+          { "datetime": "2026-06-28T16:40:00", "venue": "大影格" }
+        ]
+      },
+      {
+        "title": "失控救援",
+        "runtime": 90,
+        "sessions": [
+          { "datetime": "2026-06-06T14:10:00", "venue": "大影格" },
+          { "datetime": "2026-06-21T16:30:00", "venue": "大影格" },
+          { "datetime": "2026-06-27T13:10:00", "venue": "大影格" }
+        ]
+      },
+      {
+        "title": "去死吧，親愛的",
+        "runtime": 118,
+        "sessions": [
+          { "datetime": "2026-06-14T19:20:00", "venue": "大影格" },
+          { "datetime": "2026-06-21T13:30:00", "venue": "大影格" }
+        ]
+      },
+      {
+        "title": "慕雪德",
+        "runtime": 81,
+        "sessions": [
+          { "datetime": "2026-06-07T13:00:00", "venue": "大影格" },
+          { "datetime": "2026-06-20T17:00:00", "venue": "大影格" }
+        ]
+      },
+      {
+        "title": "比爾道格拉斯三部曲",
+        "runtime": 175,
+        "sessions": [
+          { "datetime": "2026-06-07T18:10:00", "venue": "大影格" },
+          { "datetime": "2026-06-13T14:10:00", "venue": "大影格" }
+        ]
+      },
+      {
+        "title": "同志們",
+        "runtime": 181,
+        "sessions": [
+          { "datetime": "2026-06-13T18:20:00", "venue": "大影格" },
+          { "datetime": "2026-06-19T12:40:00", "venue": "大影格" }
+        ]
+      },
+      {
+        "title": "特務女間諜王",
+        "runtime": 88,
+        "sessions": [
+          { "datetime": "2026-06-13T15:20:00", "venue": "小影格" },
+          { "datetime": "2026-06-21T16:20:00", "venue": "小影格" },
+          { "datetime": "2026-06-27T13:50:00", "venue": "小影格" }
+        ]
+      },
+      {
+        "title": "007：金手指",
+        "runtime": 110,
+        "sessions": [
+          { "datetime": "2026-06-21T19:00:00", "venue": "大影格" },
+          { "datetime": "2026-06-27T15:50:00", "venue": "大影格" }
+        ]
+      },
+      {
+        "title": "芭比之夢幻仙境",
+        "runtime": 71,
+        "sessions": [
+          { "datetime": "2026-06-06T14:30:00", "venue": "小影格" },
+          { "datetime": "2026-06-21T14:30:00", "venue": "小影格" }
+        ]
+      },
+      {
+        "title": "芭比之夢幻仙境 美人魚芭比",
+        "runtime": 74,
+        "sessions": [
+          { "datetime": "2026-06-13T13:30:00", "venue": "小影格" },
+          { "datetime": "2026-06-28T14:30:00", "venue": "小影格" }
+        ]
+      },
+      {
+        "title": "甘露水",
+        "runtime": 142,
+        "sessions": [
+          { "datetime": "2026-06-14T13:30:00", "venue": "大影格" },
+          { "datetime": "2026-06-20T13:00:00", "venue": "大影格" },
+          { "datetime": "2026-06-27T19:00:00", "venue": "小影格" }
+        ]
+      },
+      {
+        "title": "流年似水",
+        "runtime": 128,
+        "sessions": [
+          { "datetime": "2026-06-06T19:10:00", "venue": "大影格" },
+          { "datetime": "2026-06-14T14:00:00", "venue": "小影格" },
+          { "datetime": "2026-06-19T19:10:00", "venue": "大影格" },
+          { "datetime": "2026-06-27T16:00:00", "venue": "小影格" }
+        ]
+      },
+      {
+        "title": "策馬入林（數位修復版）",
+        "runtime": 112,
+        "sessions": [
+          { "datetime": "2026-06-07T18:30:00", "venue": "小影格" },
+          { "datetime": "2026-06-14T16:50:00", "venue": "小影格" },
+          { "datetime": "2026-06-21T18:30:00", "venue": "小影格" },
+          { "datetime": "2026-06-28T16:20:00", "venue": "小影格" }
+        ]
+      }
+    ]
+  }
