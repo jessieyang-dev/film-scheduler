@@ -4,6 +4,7 @@ import { usePlans } from '../hooks/usePlans'
 import { useSchedulerSettings, DEFAULTS as SETTINGS_DEFAULTS } from '../hooks/useSchedulerSettings'
 import { generateTwoSolutions } from '../utils/scheduler'
 import { exportICS } from '../utils/icsExport'
+import { exportScheduleAsText } from '../utils/textExport'
 import { getMovieColor, getMovieDotColor } from '../utils/colors'
 
 // ─── Constants ────────────────────────────────────────────────────────────────
@@ -150,9 +151,17 @@ function IcsIcon() {
   )
 }
 
+function ClipboardIcon() {
+  return (
+    <svg xmlns="http://www.w3.org/2000/svg" className="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3" />
+    </svg>
+  )
+}
+
 // ─── Solution detail (full schedule) ─────────────────────────────────────────
 
-function SolutionDetail({ solution, isApplied, onApply, onExport, movieIndexMap }) {
+function SolutionDetail({ solution, isApplied, onApply, onExport, onTextExport, textCopied, movieIndexMap }) {
   const sortedDates = Object.keys(solution.schedule).sort()
   return (
     <div>
@@ -179,10 +188,16 @@ function SolutionDetail({ solution, isApplied, onApply, onExport, movieIndexMap 
             {isApplied ? '● 套用中' : '套用到月曆'}
           </button>
           {isApplied && (
-            <button type="button" onClick={onExport}
-              className="flex items-center gap-1.5 px-3 py-1.5 bg-gray-800 text-white rounded-lg text-sm font-medium hover:bg-gray-900 transition-colors">
-              <IcsIcon />匯出 .ics
-            </button>
+            <>
+              <button type="button" onClick={onExport}
+                className="flex items-center gap-1.5 px-3 py-1.5 bg-gray-800 text-white rounded-lg text-sm font-medium hover:bg-gray-900 transition-colors">
+                <IcsIcon />匯出 .ics
+              </button>
+              <button type="button" onClick={onTextExport}
+                className="flex items-center gap-1.5 px-3 py-1.5 bg-gray-100 text-gray-700 rounded-lg text-sm font-medium hover:bg-gray-200 transition-colors">
+                <ClipboardIcon />{textCopied ? '已複製！' : '匯出純文字'}
+              </button>
+            </>
           )}
         </div>
       </div>
@@ -635,6 +650,18 @@ export default function Suggestions() {
     setSelectedDate(null)
   }
 
+  // ── Text export ───────────────────────────────────────────────────────────
+
+  const [textCopied, setTextCopied] = useState(false)
+
+  async function handleTextExport() {
+    if (!appliedSolution) return
+    const text = exportScheduleAsText(appliedSolution.schedule, movies)
+    await navigator.clipboard.writeText(text)
+    setTextCopied(true)
+    setTimeout(() => setTextCopied(false), 1500)
+  }
+
   // ── Derived UI ────────────────────────────────────────────────────────────
 
   const selectedCount = schedulable.filter(m => !excludedIds.has(m.id)).length
@@ -1052,6 +1079,8 @@ export default function Suggestions() {
               isApplied={true}
               onApply={() => {}}
               onExport={() => exportICS(appliedSolution.schedule)}
+              onTextExport={handleTextExport}
+              textCopied={textCopied}
               movieIndexMap={movieIndexMap}
             />
           </div>

@@ -1,6 +1,7 @@
 {
     "id": "taipei-lit-film-2026",
     "name": "2026 台北文學閱影展",
+    "hidden": true,
     "venue": "光點台北 / 光點華山",
     "year": 2026,
     "month": 5,

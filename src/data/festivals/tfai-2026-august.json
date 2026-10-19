@@ -1,0 +1,153 @@
+{
+    "id": "tfai-2026-august",
+    "name": "國家影視聽中心 2026 八月",
+    "hidden": true,
+    "venue": "國家影視聽中心",
+    "year": 2026,
+    "month": 8,
+    "movies": [
+      {
+        "title": "【出去走走ㄗㄗㄗ】短片輯",
+        "runtime": 83,
+        "sessions": [
+          { "datetime": "2026-08-01T14:20:00", "venue": "小影格" },
+          { "datetime": "2026-08-23T14:00:00", "venue": "小影格" }
+        ]
+      },
+      {
+        "title": "豬八戒與孫悟空",
+        "runtime": 113,
+        "sessions": [
+          { "datetime": "2026-08-01T16:20:00", "venue": "小影格" },
+          { "datetime": "2026-08-09T16:20:00", "venue": "小影格" }
+        ]
+      },
+      {
+        "title": "三更2：餃子",
+        "runtime": 98,
+        "sessions": [
+          { "datetime": "2026-08-01T16:30:00", "venue": "大影格" },
+          { "datetime": "2026-08-07T19:30:00", "venue": "大影格" },
+          { "datetime": "2026-08-15T16:30:00", "venue": "大影格" }
+        ]
+      },
+      {
+        "title": "窒息",
+        "runtime": 160,
+        "sessions": [
+          { "datetime": "2026-08-01T18:50:00", "venue": "大影格" },
+          { "datetime": "2026-08-09T18:40:00", "venue": "大影格" },
+          { "datetime": "2026-08-22T15:40:00", "venue": "大影格" }
+        ]
+      },
+      {
+        "title": "街頭巷尾（數位修復版）",
+        "runtime": 106,
+        "sessions": [
+          { "datetime": "2026-08-01T19:00:00", "venue": "小影格" },
+          { "datetime": "2026-08-09T19:00:00", "venue": "小影格" },
+          { "datetime": "2026-08-15T19:30:00", "venue": "大影格" },
+          { "datetime": "2026-08-30T19:20:00", "venue": "小影格" }
+        ]
+      },
+      {
+        "title": "我們",
+        "runtime": 124,
+        "sessions": [
+          { "datetime": "2026-08-02T13:30:00", "venue": "大影格" },
+          { "datetime": "2026-08-08T16:20:00", "venue": "大影格" },
+          { "datetime": "2026-08-15T19:10:00", "venue": "大影格" }
+        ]
+      },
+      {
+        "title": "罪人",
+        "runtime": 145,
+        "sessions": [
+          { "datetime": "2026-08-02T16:10:00", "venue": "大影格" },
+          { "datetime": "2026-08-22T19:00:00", "venue": "大影格" },
+          { "datetime": "2026-08-30T16:10:00", "venue": "大影格" }
+        ]
+      },
+      {
+        "title": "我只是個士兵",
+        "runtime": 102,
+        "sessions": [
+          { "datetime": "2026-08-02T19:20:00", "venue": "大影格" },
+          { "datetime": "2026-08-08T16:30:00", "venue": "大影格" },
+          { "datetime": "2026-08-30T13:50:00", "venue": "大影格" }
+        ]
+      },
+      {
+        "title": "羊懼",
+        "runtime": 113,
+        "sessions": [
+          { "datetime": "2026-08-08T13:30:00", "venue": "大影格" },
+          { "datetime": "2026-08-23T19:30:00", "venue": "大影格" }
+        ]
+      },
+      {
+        "title": "我的凡爾賽日記",
+        "runtime": 89,
+        "sessions": [
+          { "datetime": "2026-08-08T14:30:00", "venue": "小影格" },
+          { "datetime": "2026-08-16T14:30:00", "venue": "小影格" }
+        ]
+      },
+      {
+        "title": "歡迎來到極樂弒界",
+        "runtime": 124,
+        "sessions": [
+          { "datetime": "2026-08-08T19:20:00", "venue": "大影格" },
+          { "datetime": "2026-08-16T16:30:00", "venue": "大影格" },
+          { "datetime": "2026-08-21T19:20:00", "venue": "大影格" }
+        ]
+      },
+      {
+        "title": "金鳳銀鵝",
+        "runtime": 99,
+        "sessions": [
+          { "datetime": "2026-08-09T14:10:00", "venue": "小影格" },
+          { "datetime": "2026-08-15T16:10:00", "venue": "小影格" }
+        ]
+      },
+      {
+        "title": "人造意識",
+        "runtime": 115,
+        "sessions": [
+          { "datetime": "2026-08-09T16:00:00", "venue": "大影格" },
+          { "datetime": "2026-08-16T19:30:00", "venue": "大影格" },
+          { "datetime": "2026-08-29T19:30:00", "venue": "大影格" }
+        ]
+      },
+      {
+        "title": "兩相好（數位修復版）",
+        "runtime": 111,
+        "sessions": [
+          { "datetime": "2026-08-16T13:40:00", "venue": "大影格" },
+          { "datetime": "2026-08-30T19:30:00", "venue": "大影格" }
+        ]
+      },
+      {
+        "title": "不受歡迎的朋友：莫斯科最後一息",
+        "runtime": 331,
+        "sessions": [
+          { "datetime": "2026-08-23T13:00:00", "venue": "大影格" },
+          { "datetime": "2026-08-29T12:40:00", "venue": "大影格" }
+        ]
+      },
+      {
+        "title": "南北一家親",
+        "runtime": 115,
+        "sessions": [
+          { "datetime": "2026-08-30T13:30:00", "venue": "小影格" }
+        ]
+      },
+      {
+        "title": "南北喜相逢",
+        "runtime": 149,
+        "sessions": [
+          { "datetime": "2026-08-30T16:20:00", "venue": "小影格" }
+        ]
+      }
+    ]
+  }

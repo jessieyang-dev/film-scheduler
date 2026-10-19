@@ -1,10 +1,17 @@
-import { useState } from 'react'
+import { useMemo, useState } from 'react'
 import { useMovies } from '../hooks/useMovies'
 import { getMovieColor } from '../utils/colors'
+import { getFestivalSections, countSelectedMovies } from '../utils/festivalSections'
+import { sortFestivals } from '../utils/festivalOrder'
 import TmdbSearch from '../components/TmdbSearch'
 
 const festivalModules = import.meta.glob('../data/festivals/*.json', { eager: true })
-const ALL_FESTIVALS = Object.values(festivalModules).map(m => m.default ?? m)
+// Dropdown order is explicit (see sortFestivals), not glob/filename order.
+const ALL_FESTIVALS = sortFestivals(
+  Object.values(festivalModules)
+    .map(m => m.default ?? m)
+    .filter(f => !f.hidden)
+)
 
 function formatRuntime(minutes) {
   const h = Math.floor(minutes / 60)
@@ -45,6 +52,19 @@ export default function MovieManager() {
   const [festivalId, setFestivalId] = useState('')
   const [showLoadChoice, setShowLoadChoice] = useState(false)
   const selectedFestival = ALL_FESTIVALS.find(f => f.id === festivalId) ?? null
+
+  // Section (單元) picker — only for festivals whose movies carry a `section`
+  const festivalSections = useMemo(() => getFestivalSections(selectedFestival), [selectedFestival])
+  const [showSectionChoice, setShowSectionChoice] = useState(false)
+  const [checkedSections, setCheckedSections] = useState([]) // default: none checked
+  // Section filter carried into the overwrite/merge step; null = no filtering
+  const [pendingSections, setPendingSections] = useState(null)
+  const checkedMovieCount = useMemo(
+    () => (selectedFestival && checkedSections.length > 0
+      ? countSelectedMovies(selectedFestival, checkedSections)
+      : 0),
+    [selectedFestival, checkedSections]
+  )
 
   // Add movie form
   const [title, setTitle] = useState('')
@@ -137,21 +157,56 @@ export default function MovieManager() {
     setEditingSession(null)
   }
 
+  function resetLoader() {
+    setFestivalId('')
+    setShowLoadChoice(false)
+    setShowSectionChoice(false)
+    setCheckedSections([])
+    setPendingSections(null)
+  }
+
   function handleLoad() {
     if (!selectedFestival) return
+    // Sectioned festival: pick 單元 first, nothing checked by default
+    if (festivalSections.length > 0) {
+      setCheckedSections([])
+      setShowSectionChoice(true)
+      return
+    }
+    startImport(null)
+  }
+
+  // sections: array of section keys to import, or null for the whole festival
+  function startImport(sections) {
     if (movies.length === 0) {
-      importFestivalWithMode(selectedFestival, 'overwrite')
-      setFestivalId('')
+      importFestivalWithMode(selectedFestival, 'overwrite', sections)
+      resetLoader()
     } else {
+      setPendingSections(sections)
+      setShowSectionChoice(false)
       setShowLoadChoice(true)
     }
   }
 
+  function toggleSection(key) {
+    setCheckedSections(prev =>
+      prev.includes(key) ? prev.filter(k => k !== key) : [...prev, key]
+    )
+  }
+
+  function handleSectionConfirm() {
+    if (checkedSections.length === 0) return
+    startImport(checkedSections)
+  }
+
   function handleLoadChoice(choice) {
     setShowLoadChoice(false)
-    if (choice === 'cancel' || !selectedFestival) return
-    importFestivalWithMode(selectedFestival, choice)
-    setFestivalId('')
+    if (choice === 'cancel' || !selectedFestival) {
+      resetLoader()
+      return
+    }
+    importFestivalWithMode(selectedFestival, choice, pendingSections)
+    resetLoader()
   }
 
   return (
@@ -176,7 +231,13 @@ export default function MovieManager() {
           <div className="flex flex-col sm:flex-row gap-3">
             <select
               value={festivalId}
-              onChange={e => { setFestivalId(e.target.value); setShowLoadChoice(false) }}
+              onChange={e => {
+                setFestivalId(e.target.value)
+                setShowLoadChoice(false)
+                setShowSectionChoice(false)
+                setCheckedSections([])
+                setPendingSections(null)
+              }}
               className={`flex-1 ${inputCls}`}
             >
               <option value="">選擇影展...</option>
@@ -184,7 +245,7 @@ export default function MovieManager() {
                 <option key={f.id} value={f.id}>{f.name}</option>
               ))}
             </select>
-            {!showLoadChoice && (
+            {!showLoadChoice && !showSectionChoice && (
               <button
                 type="button"
                 onClick={handleLoad}
@@ -195,18 +256,93 @@ export default function MovieManager() {
               </button>
             )}
           </div>
-          {selectedFestival && !showLoadChoice && (() => {
+          {selectedFestival && !showLoadChoice && !showSectionChoice && (() => {
             const { sessions, range } = getFestivalInfo(selectedFestival)
             return (
               <p className="text-xs text-gray-500 mt-2">
                 {selectedFestival.movies.length} 部電影 · {sessions} 場次
                 {range && ` · ${range}`}
+                {festivalSections.length > 0 && ` · ${festivalSections.length} 個單元`}
               </p>
             )
           })()}
+
+          {/* Step 1 (sectioned festivals only): pick 單元 */}
+          {showSectionChoice && selectedFestival && (
+            <div className="mt-3 bg-gray-50 border border-gray-200 rounded-lg p-4">
+              <div className="flex items-center justify-between gap-3 mb-3">
+                <p className="text-sm font-medium text-gray-700">選擇要匯入的單元</p>
+                <div className="flex gap-2 shrink-0">
+                  <button
+                    type="button"
+                    onClick={() => setCheckedSections(festivalSections.map(s => s.key))}
+                    className="px-2.5 py-1 text-xs border border-gray-300 text-gray-600 rounded-lg hover:border-orange-300 hover:text-orange-600 transition-colors"
+                  >
+                    全選
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setCheckedSections([])}
+                    className="px-2.5 py-1 text-xs border border-gray-300 text-gray-600 rounded-lg hover:border-orange-300 hover:text-orange-600 transition-colors"
+                  >
+                    全不選
+                  </button>
+                </div>
+              </div>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-1 mb-3 max-h-72 overflow-y-auto">
+                {festivalSections.map(section => (
+                  <label
+                    key={section.key}
+                    className="flex items-center gap-2 px-2 py-1.5 rounded-lg hover:bg-white cursor-pointer"
+                  >
+                    <input
+                      type="checkbox"
+                      checked={checkedSections.includes(section.key)}
+                      onChange={() => toggleSection(section.key)}
+                      className="w-4 h-4 accent-orange-500 shrink-0"
+                    />
+                    <span className="text-xs text-gray-700 truncate">
+                      {section.label}
+                      <span className="text-gray-400">（{section.count}）</span>
+                    </span>
+                  </label>
+                ))}
+              </div>
+              <div className="flex flex-wrap items-center gap-2">
+                <button
+                  type="button"
+                  onClick={handleSectionConfirm}
+                  disabled={checkedSections.length === 0}
+                  className="px-3 py-2 bg-orange-500 text-white text-xs rounded-lg hover:bg-orange-600 disabled:opacity-40 disabled:cursor-not-allowed transition-colors font-medium"
+                >
+                  確認匯入
+                </button>
+                <button
+                  type="button"
+                  onClick={resetLoader}
+                  className="px-3 py-2 bg-gray-100 text-gray-600 text-xs rounded-lg hover:bg-gray-200 transition-colors"
+                >
+                  取消
+                </button>
+                <span className="text-xs text-gray-500">
+                  {checkedSections.length === 0
+                    ? '請至少勾選一個單元'
+                    : `已選 ${checkedSections.length} 個單元 · ${checkedMovieCount} 部電影`}
+                </span>
+              </div>
+            </div>
+          )}
+
+          {/* Step 2: overwrite / merge */}
           {showLoadChoice && selectedFestival && (
             <div className="mt-3 bg-gray-50 border border-gray-200 rounded-lg p-4">
               <p className="text-sm font-medium text-gray-700 mb-2">您已有片單，請選擇載入方式：</p>
+              {pendingSections && (
+                <p className="text-xs text-gray-500 mb-2">
+                  將匯入 {pendingSections.length} 個單元 ·{' '}
+                  {countSelectedMovies(selectedFestival, pendingSections)} 部電影
+                </p>
+              )}
               <div className="space-y-1.5 mb-3">
                 <p className="text-xs text-gray-500">
                   <span className="font-medium text-gray-600">① 覆蓋相同片名</span>

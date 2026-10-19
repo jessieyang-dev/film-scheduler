@@ -1,0 +1,70 @@
+{
+    "id": "ghff-2026-nov-taichung",
+    "name": "2026 金馬影展（台中）",
+    "venue": "台中iFG遠雄廣場威秀 3廳",
+    "year": 2026,
+    "month": 11,
+    "order": 2,
+    "movies": [
+      {
+        "title": "首爾守護者",
+        "runtime": 72,
+        "sessions": [
+          {
+            "datetime": "2026-11-14T12:30:00",
+            "venue": "台中iFG遠雄廣場威秀 3廳"
+          }
+        ]
+      },
+      {
+        "title": "有用的人",
+        "runtime": 111,
+        "sessions": [
+          {
+            "datetime": "2026-11-14T14:20:00",
+            "venue": "台中iFG遠雄廣場威秀 3廳"
+          }
+        ]
+      },
+      {
+        "title": "暗影天使",
+        "runtime": 129,
+        "sessions": [
+          {
+            "datetime": "2026-11-14T16:40:00",
+            "venue": "台中iFG遠雄廣場威秀 3廳"
+          }
+        ]
+      },
+      {
+        "title": "檢察追緝令",
+        "runtime": 114,
+        "sessions": [
+          {
+            "datetime": "2026-11-15T11:00:00",
+            "venue": "台中iFG遠雄廣場威秀 3廳"
+          }
+        ]
+      },
+      {
+        "title": "無處安放的青春（司法講堂）",
+        "runtime": 105,
+        "sessions": [
+          {
+            "datetime": "2026-11-15T13:30:00",
+            "venue": "台中iFG遠雄廣場威秀 3廳"
+          }
+        ]
+      },
+      {
+        "title": "破碎十七（司法講堂）",
+        "runtime": 106,
+        "sessions": [
+          {
+            "datetime": "2026-11-15T16:20:00",
+            "venue": "台中iFG遠雄廣場威秀 3廳"
+          }
+        ]
+      }
+    ]
+  }

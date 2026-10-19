@@ -1,0 +1,2944 @@
+{
+  "id": "ghff-2026-nov",
+  "name": "2026 金馬影展（台北）",
+  "venue": "台北信義威秀 / MUVIE",
+  "year": 2026,
+  "month": 11,
+  "order": 1,
+  "sections": [
+    "開閉幕片",
+    "金馬獎入圍影片",
+    "華語首映",
+    "名家饗宴",
+    "影迷嘉年華",
+    "影壇新勢力",
+    "不設防地帶",
+    "亞洲之窗",
+    "日正當中",
+    "罪與罰之外",
+    "金馬✕柏林新世代",
+    "日常酷兒",
+    "搖滾再放送",
+    "奇幻特快車",
+    "經典影事",
+    "電影如何成為我們",
+    "致敬：今村昌平",
+    "遇見大師"
+  ],
+  "movies": [
+    {
+      "title": "告別的年代＋影人出席",
+      "runtime": 142,
+      "section": "開閉幕片",
+      "sessions": [
+        {
+          "datetime": "2026-11-06T19:00:00",
+          "venue": "MUVIE TITAN"
+        }
+      ]
+    },
+    {
+      "title": "告別的年代",
+      "runtime": 142,
+      "section": "開閉幕片",
+      "sessions": [
+        {
+          "datetime": "2026-11-06T19:00:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "花臉貓：修羅道＋影人出席",
+      "runtime": 102,
+      "section": "開閉幕片",
+      "sessions": [
+        {
+          "datetime": "2026-11-21T18:10:00",
+          "venue": "MUVIE TITAN"
+        }
+      ]
+    },
+    {
+      "title": "花臉貓：修羅道",
+      "runtime": 102,
+      "section": "開閉幕片",
+      "sessions": [
+        {
+          "datetime": "2026-11-22T10:30:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "那張照片裡的我們＋影人出席",
+      "runtime": 141,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-07T11:10:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "迴山＋影人出席",
+      "runtime": 110,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-07T18:10:00",
+          "venue": "台北信義威秀 11廳"
+        },
+        {
+          "datetime": "2026-11-12T14:00:00",
+          "venue": "台北信義威秀 11廳"
+        }
+      ]
+    },
+    {
+      "title": "泥娃娃＋影人出席",
+      "runtime": 111,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-07T21:00:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "歡迎來到朵莉之家＋影人出席",
+      "runtime": 88,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-08T11:00:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "黑潮＋影人出席",
+      "runtime": 106,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-08T13:10:00",
+          "venue": "MUVIE TITAN"
+        }
+      ]
+    },
+    {
+      "title": "獨奏者之舞＋影人出席",
+      "runtime": 130,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-08T13:20:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "【金馬獎入圍紀錄短片A】＋影人出席",
+      "runtime": 72,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-08T17:30:00",
+          "venue": "台北信義威秀 11廳"
+        }
+      ]
+    },
+    {
+      "title": "我們不是什麼",
+      "runtime": 128,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-09T11:50:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "那張照片裡的我們",
+      "runtime": 141,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-09T14:30:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "日光",
+      "runtime": 101,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-09T15:00:00",
+          "venue": "台北信義威秀 11廳"
+        }
+      ]
+    },
+    {
+      "title": "UFO離奇命案",
+      "runtime": 86,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-09T17:10:00",
+          "venue": "台北信義威秀 11廳"
+        }
+      ]
+    },
+    {
+      "title": "【金馬獎入圍劇情短片B】",
+      "runtime": 61,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-09T17:10:00",
+          "venue": "台北信義威秀 12廳"
+        }
+      ]
+    },
+    {
+      "title": "死亡賭局",
+      "runtime": 96,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-09T17:20:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "離開即景＋影人出席",
+      "runtime": 82,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-09T19:10:00",
+          "venue": "台北信義威秀 11廳"
+        }
+      ]
+    },
+    {
+      "title": "兩個油漆匠",
+      "runtime": 119,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-10T11:50:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "歡迎來到朵莉之家",
+      "runtime": 88,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-10T17:10:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "【金馬獎入圍紀錄短片A】",
+      "runtime": 72,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-10T17:30:00",
+          "venue": "台北信義威秀 11廳"
+        }
+      ]
+    },
+    {
+      "title": "熊山記 Sinisusu Tua Pucumayan＋影人出席",
+      "runtime": 89,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-10T19:10:00",
+          "venue": "台北信義威秀 11廳"
+        }
+      ]
+    },
+    {
+      "title": "功夫",
+      "runtime": 127,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-10T21:00:00",
+          "venue": "台北信義威秀 13廳"
+        },
+        {
+          "datetime": "2026-11-11T16:20:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "黑潮",
+      "runtime": 106,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-11T11:50:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "離開即景",
+      "runtime": 82,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-11T13:40:00",
+          "venue": "台北信義威秀 12廳"
+        }
+      ]
+    },
+    {
+      "title": "孽子",
+      "runtime": 106,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-11T14:10:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "死亡賭局＋影人出席",
+      "runtime": 96,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-11T21:30:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "陽光女子合唱團",
+      "runtime": 134,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-12T16:10:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "日光＋影人出席",
+      "runtime": 101,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-12T18:40:00",
+          "venue": "台北信義威秀 12廳"
+        }
+      ]
+    },
+    {
+      "title": "熊山記 Sinisusu Tua Pucumayan",
+      "runtime": 89,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-13T10:40:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "獨奏者之舞",
+      "runtime": 130,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-13T12:40:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "孽子＋影人出席",
+      "runtime": 106,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-14T18:20:00",
+          "venue": "台北信義威秀 11廳"
+        }
+      ]
+    },
+    {
+      "title": "兩個油漆匠＋影人出席",
+      "runtime": 119,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-15T13:10:00",
+          "venue": "台北信義威秀 11廳"
+        }
+      ]
+    },
+    {
+      "title": "搭錯車＋影人出席",
+      "runtime": 93,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-15T16:00:00",
+          "venue": "台北信義威秀 11廳"
+        }
+      ]
+    },
+    {
+      "title": "搭錯車",
+      "runtime": 93,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-16T12:20:00",
+          "venue": "台北信義威秀 11廳"
+        }
+      ]
+    },
+    {
+      "title": "【金馬獎入圍劇情短片A】",
+      "runtime": 56,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-16T13:10:00",
+          "venue": "台北信義威秀 10廳"
+        }
+      ]
+    },
+    {
+      "title": "我親愛的怪孩子＋影人出席",
+      "runtime": 108,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-16T18:40:00",
+          "venue": "台北信義威秀 10廳"
+        },
+        {
+          "datetime": "2026-11-19T21:00:00",
+          "venue": "台北信義威秀 10廳"
+        }
+      ]
+    },
+    {
+      "title": "善男信女",
+      "runtime": 97,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-16T21:30:00",
+          "venue": "台北信義威秀 11廳"
+        }
+      ]
+    },
+    {
+      "title": "【金馬獎入圍動畫短片】",
+      "runtime": 46,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-17T12:50:00",
+          "venue": "台北信義威秀 11廳"
+        }
+      ]
+    },
+    {
+      "title": "【金馬獎入圍紀錄短片B】",
+      "runtime": 67,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-17T16:30:00",
+          "venue": "台北信義威秀 11廳"
+        }
+      ]
+    },
+    {
+      "title": "謊言生活",
+      "runtime": 110,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-17T21:00:00",
+          "venue": "台北信義威秀 11廳"
+        },
+        {
+          "datetime": "2026-11-20T21:20:00",
+          "venue": "台北信義威秀 12廳"
+        }
+      ]
+    },
+    {
+      "title": "第四幕",
+      "runtime": 113,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-18T11:00:00",
+          "venue": "台北信義威秀 11廳"
+        }
+      ]
+    },
+    {
+      "title": "泥娃娃",
+      "runtime": 111,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-18T13:30:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "泡泡糖女孩＋影人出席",
+      "runtime": 99,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-18T16:20:00",
+          "venue": "台北信義威秀 10廳"
+        },
+        {
+          "datetime": "2026-11-20T18:50:00",
+          "venue": "台北信義威秀 11廳"
+        }
+      ]
+    },
+    {
+      "title": "沙央",
+      "runtime": 100,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-19T13:50:00",
+          "venue": "台北信義威秀 11廳"
+        }
+      ]
+    },
+    {
+      "title": "女孩＋影人出席",
+      "runtime": 124,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-19T21:00:00",
+          "venue": "台北信義威秀 11廳"
+        }
+      ]
+    },
+    {
+      "title": "滄海琴聲＋影人出席",
+      "runtime": 114,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-20T13:40:00",
+          "venue": "台北信義威秀 11廳"
+        },
+        {
+          "datetime": "2026-11-21T15:30:00",
+          "venue": "台北信義威秀 12廳"
+        }
+      ]
+    },
+    {
+      "title": "魔法星圖＋影人出席",
+      "runtime": 85,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-20T16:10:00",
+          "venue": "台北信義威秀 12廳"
+        },
+        {
+          "datetime": "2026-11-21T19:20:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "狂忘警探",
+      "runtime": 87,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-20T16:30:00",
+          "venue": "台北信義威秀 11廳"
+        }
+      ]
+    },
+    {
+      "title": "快要到達家了＋影人出席",
+      "runtime": 96,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-20T17:00:00",
+          "venue": "台北信義威秀 10廳"
+        },
+        {
+          "datetime": "2026-11-21T18:20:00",
+          "venue": "台北信義威秀 12廳"
+        }
+      ]
+    },
+    {
+      "title": "善男信女＋影人出席",
+      "runtime": 97,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-20T18:00:00",
+          "venue": "MUVIE TITAN"
+        }
+      ]
+    },
+    {
+      "title": "第四幕＋影人出席",
+      "runtime": 113,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-20T18:30:00",
+          "venue": "台北信義威秀 12廳"
+        }
+      ]
+    },
+    {
+      "title": "沙央＋影人出席",
+      "runtime": 100,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-20T19:00:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "【金馬獎入圍紀錄短片B】＋影人出席",
+      "runtime": 67,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-20T19:30:00",
+          "venue": "台北信義威秀 10廳"
+        }
+      ]
+    },
+    {
+      "title": "我們不是陌生人＋影人出席",
+      "runtime": 157,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-20T20:30:00",
+          "venue": "MUVIE TITAN"
+        }
+      ]
+    },
+    {
+      "title": "那道陽光在外明媚＋影人出席",
+      "runtime": 84,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-20T21:20:00",
+          "venue": "台北信義威秀 11廳"
+        },
+        {
+          "datetime": "2026-11-21T15:30:00",
+          "venue": "台北信義威秀 10廳"
+        }
+      ]
+    },
+    {
+      "title": "【金馬獎入圍劇情短片A】＋影人出席",
+      "runtime": 56,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-20T21:40:00",
+          "venue": "台北信義威秀 10廳"
+        }
+      ]
+    },
+    {
+      "title": "【金馬獎入圍動畫短片】＋影人出席",
+      "runtime": 46,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-20T21:40:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "陽光女子合唱團＋影人出席",
+      "runtime": 134,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-21T12:50:00",
+          "venue": "台北信義威秀 11廳"
+        }
+      ]
+    },
+    {
+      "title": "狂忘警探＋影人出席",
+      "runtime": 87,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-21T15:40:00",
+          "venue": "MUVIE TITAN"
+        }
+      ]
+    },
+    {
+      "title": "雙囍＋影人出席",
+      "runtime": 130,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-21T17:40:00",
+          "venue": "台北信義威秀 10廳"
+        }
+      ]
+    },
+    {
+      "title": "我們不是什麼＋影人出席",
+      "runtime": 128,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-21T20:50:00",
+          "venue": "台北信義威秀 10廳"
+        }
+      ]
+    },
+    {
+      "title": "UFO離奇命案＋影人出席",
+      "runtime": 86,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-21T21:30:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "【金馬獎入圍劇情短片B】＋影人出席",
+      "runtime": 61,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-21T22:10:00",
+          "venue": "台北信義威秀 11廳"
+        }
+      ]
+    },
+    {
+      "title": "我們不是陌生人",
+      "runtime": 157,
+      "section": "金馬獎入圍影片",
+      "sessions": [
+        {
+          "datetime": "2026-11-22T13:00:00",
+          "venue": "台北信義威秀 11廳"
+        }
+      ]
+    },
+    {
+      "title": "中場休息（含10分鐘中場休息）＋影人出席",
+      "runtime": 226,
+      "section": "華語首映",
+      "sessions": [
+        {
+          "datetime": "2026-11-07T13:40:00",
+          "venue": "MUVIE TITAN"
+        }
+      ]
+    },
+    {
+      "title": "急診室的奇蹟：第1-2集＋影人出席",
+      "runtime": 93,
+      "section": "華語首映",
+      "sessions": [
+        {
+          "datetime": "2026-11-07T18:30:00",
+          "venue": "MUVIE TITAN"
+        }
+      ]
+    },
+    {
+      "title": "急診室的奇蹟：第1-2集",
+      "runtime": 93,
+      "section": "華語首映",
+      "sessions": [
+        {
+          "datetime": "2026-11-08T10:30:00",
+          "venue": "台北信義威秀 12廳"
+        }
+      ]
+    },
+    {
+      "title": "明月共此時＋影人出席",
+      "runtime": 104,
+      "section": "華語首映",
+      "sessions": [
+        {
+          "datetime": "2026-11-08T19:00:00",
+          "venue": "台北信義威秀 10廳"
+        },
+        {
+          "datetime": "2026-11-09T16:00:00",
+          "venue": "台北信義威秀 10廳"
+        }
+      ]
+    },
+    {
+      "title": "我們的藍調時光：第1-2集＋影人出席",
+      "runtime": 96,
+      "section": "華語首映",
+      "sessions": [
+        {
+          "datetime": "2026-11-10T18:40:00",
+          "venue": "MUVIE TITAN"
+        },
+        {
+          "datetime": "2026-11-11T17:10:00",
+          "venue": "台北信義威秀 11廳"
+        }
+      ]
+    },
+    {
+      "title": "我的意思是＋影人出席",
+      "runtime": 134,
+      "section": "華語首映",
+      "sessions": [
+        {
+          "datetime": "2026-11-11T18:30:00",
+          "venue": "台北信義威秀 12廳"
+        },
+        {
+          "datetime": "2026-11-13T15:40:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "【短片C：她年她月】",
+      "runtime": 69,
+      "section": "華語首映",
+      "sessions": [
+        {
+          "datetime": "2026-11-11T21:50:00",
+          "venue": "台北信義威秀 11廳"
+        },
+        {
+          "datetime": "2026-11-19T16:20:00",
+          "venue": "台北信義威秀 12廳"
+        }
+      ]
+    },
+    {
+      "title": "【短片A：未來未來】",
+      "runtime": 63,
+      "section": "華語首映",
+      "sessions": [
+        {
+          "datetime": "2026-11-12T14:00:00",
+          "venue": "台北信義威秀 10廳"
+        },
+        {
+          "datetime": "2026-11-16T22:00:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "【短片A：未來未來】＋影人出席",
+      "runtime": 63,
+      "section": "華語首映",
+      "sessions": [
+        {
+          "datetime": "2026-11-14T14:00:00",
+          "venue": "台北信義威秀 11廳"
+        }
+      ]
+    },
+    {
+      "title": "歌舞的我們＋影人出席",
+      "runtime": 85,
+      "section": "華語首映",
+      "sessions": [
+        {
+          "datetime": "2026-11-14T16:00:00",
+          "venue": "台北信義威秀 11廳"
+        },
+        {
+          "datetime": "2026-11-15T10:50:00",
+          "venue": "台北信義威秀 11廳"
+        }
+      ]
+    },
+    {
+      "title": "【短片B：假以時日】＋影人出席",
+      "runtime": 87,
+      "section": "華語首映",
+      "sessions": [
+        {
+          "datetime": "2026-11-15T19:00:00",
+          "venue": "台北信義威秀 12廳"
+        },
+        {
+          "datetime": "2026-11-21T16:50:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "一路狂奔",
+      "runtime": 92,
+      "section": "華語首映",
+      "sessions": [
+        {
+          "datetime": "2026-11-16T16:20:00",
+          "venue": "台北信義威秀 12廳"
+        }
+      ]
+    },
+    {
+      "title": "【短片B：假以時日】",
+      "runtime": 87,
+      "section": "華語首映",
+      "sessions": [
+        {
+          "datetime": "2026-11-17T14:10:00",
+          "venue": "台北信義威秀 12廳"
+        }
+      ]
+    },
+    {
+      "title": "順風順水＋影人出席",
+      "runtime": 89,
+      "section": "華語首映",
+      "sessions": [
+        {
+          "datetime": "2026-11-17T18:40:00",
+          "venue": "台北信義威秀 11廳"
+        },
+        {
+          "datetime": "2026-11-18T21:10:00",
+          "venue": "台北信義威秀 11廳"
+        }
+      ]
+    },
+    {
+      "title": "一路狂奔＋影人出席",
+      "runtime": 92,
+      "section": "華語首映",
+      "sessions": [
+        {
+          "datetime": "2026-11-18T18:50:00",
+          "venue": "台北信義威秀 11廳"
+        }
+      ]
+    },
+    {
+      "title": "【短片C：她年她月】＋影人出席",
+      "runtime": 69,
+      "section": "華語首映",
+      "sessions": [
+        {
+          "datetime": "2026-11-21T14:40:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "假如愛有如果",
+      "runtime": 164,
+      "section": "名家饗宴",
+      "sessions": [
+        {
+          "datetime": "2026-11-06T15:30:00",
+          "venue": "MUVIE TITAN"
+        },
+        {
+          "datetime": "2026-11-07T10:20:00",
+          "venue": "MUVIE TITAN"
+        },
+        {
+          "datetime": "2026-11-08T20:40:00",
+          "venue": "MUVIE TITAN"
+        }
+      ]
+    },
+    {
+      "title": "瘋癲老人日記＋影人出席",
+      "runtime": 120,
+      "section": "名家饗宴",
+      "sessions": [
+        {
+          "datetime": "2026-11-07T19:00:00",
+          "venue": "台北信義威秀 10廳"
+        },
+        {
+          "datetime": "2026-11-08T12:40:00",
+          "venue": "台北信義威秀 10廳"
+        }
+      ]
+    },
+    {
+      "title": "豪宅女僕日記",
+      "runtime": 93,
+      "section": "名家饗宴",
+      "sessions": [
+        {
+          "datetime": "2026-11-07T22:00:00",
+          "venue": "台北信義威秀 10廳"
+        },
+        {
+          "datetime": "2026-11-10T14:40:00",
+          "venue": "台北信義威秀 10廳"
+        },
+        {
+          "datetime": "2026-11-21T12:40:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "橘子味婚禮",
+      "runtime": 115,
+      "section": "名家饗宴",
+      "sessions": [
+        {
+          "datetime": "2026-11-08T19:40:00",
+          "venue": "台北信義威秀 11廳"
+        },
+        {
+          "datetime": "2026-11-14T21:40:00",
+          "venue": "台北信義威秀 12廳"
+        },
+        {
+          "datetime": "2026-11-17T13:50:00",
+          "venue": "MUVIE TITAN"
+        }
+      ]
+    },
+    {
+      "title": "親密怪物",
+      "runtime": 115,
+      "section": "名家饗宴",
+      "sessions": [
+        {
+          "datetime": "2026-11-09T11:00:00",
+          "venue": "MUVIE TITAN"
+        },
+        {
+          "datetime": "2026-11-13T21:30:00",
+          "venue": "台北信義威秀 10廳"
+        },
+        {
+          "datetime": "2026-11-15T16:10:00",
+          "venue": "台北信義威秀 10廳"
+        }
+      ]
+    },
+    {
+      "title": "完美家庭風暴",
+      "runtime": 146,
+      "section": "名家饗宴",
+      "sessions": [
+        {
+          "datetime": "2026-11-09T18:40:00",
+          "venue": "MUVIE TITAN"
+        },
+        {
+          "datetime": "2026-11-12T13:10:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "克里姆林宮的巫師",
+      "runtime": 145,
+      "section": "名家饗宴",
+      "sessions": [
+        {
+          "datetime": "2026-11-09T20:50:00",
+          "venue": "台北信義威秀 10廳"
+        },
+        {
+          "datetime": "2026-11-13T18:30:00",
+          "venue": "台北信義威秀 10廳"
+        },
+        {
+          "datetime": "2026-11-19T11:20:00",
+          "venue": "台北信義威秀 10廳"
+        }
+      ]
+    },
+    {
+      "title": "野馬九號",
+      "runtime": 119,
+      "section": "名家饗宴",
+      "sessions": [
+        {
+          "datetime": "2026-11-10T13:20:00",
+          "venue": "MUVIE TITAN"
+        },
+        {
+          "datetime": "2026-11-12T21:30:00",
+          "venue": "MUVIE TITAN"
+        },
+        {
+          "datetime": "2026-11-19T15:50:00",
+          "venue": "MUVIE TITAN"
+        },
+        {
+          "datetime": "2026-11-22T14:10:00",
+          "venue": "MUVIE TITAN"
+        }
+      ]
+    },
+    {
+      "title": "雙生狂花",
+      "runtime": 109,
+      "section": "名家饗宴",
+      "sessions": [
+        {
+          "datetime": "2026-11-13T16:30:00",
+          "venue": "MUVIE TITAN"
+        },
+        {
+          "datetime": "2026-11-17T21:40:00",
+          "venue": "台北信義威秀 10廳"
+        },
+        {
+          "datetime": "2026-11-19T18:40:00",
+          "venue": "台北信義威秀 10廳"
+        }
+      ]
+    },
+    {
+      "title": "愛到舞春",
+      "runtime": 122,
+      "section": "影迷嘉年華",
+      "sessions": [
+        {
+          "datetime": "2026-11-06T19:00:00",
+          "venue": "台北信義威秀 10廳"
+        },
+        {
+          "datetime": "2026-11-17T11:10:00",
+          "venue": "MUVIE TITAN"
+        }
+      ]
+    },
+    {
+      "title": "蝴蝶果醬的滋味",
+      "runtime": 102,
+      "section": "影迷嘉年華",
+      "sessions": [
+        {
+          "datetime": "2026-11-06T21:50:00",
+          "venue": "台北信義威秀 12廳"
+        },
+        {
+          "datetime": "2026-11-08T19:00:00",
+          "venue": "台北信義威秀 13廳"
+        },
+        {
+          "datetime": "2026-11-12T16:30:00",
+          "venue": "台北信義威秀 12廳"
+        }
+      ]
+    },
+    {
+      "title": "噤聲：她們的故事",
+      "runtime": 97,
+      "section": "影迷嘉年華",
+      "sessions": [
+        {
+          "datetime": "2026-11-07T18:50:00",
+          "venue": "台北信義威秀 13廳"
+        },
+        {
+          "datetime": "2026-11-12T16:40:00",
+          "venue": "台北信義威秀 11廳"
+        }
+      ]
+    },
+    {
+      "title": "醉愛每一天",
+      "runtime": 115,
+      "section": "影迷嘉年華",
+      "sessions": [
+        {
+          "datetime": "2026-11-07T21:40:00",
+          "venue": "台北信義威秀 12廳"
+        },
+        {
+          "datetime": "2026-11-08T16:30:00",
+          "venue": "台北信義威秀 13廳"
+        },
+        {
+          "datetime": "2026-11-17T16:10:00",
+          "venue": "台北信義威秀 12廳"
+        }
+      ]
+    },
+    {
+      "title": "NAZA：附帶損傷",
+      "runtime": 80,
+      "section": "影迷嘉年華",
+      "sessions": [
+        {
+          "datetime": "2026-11-09T14:10:00",
+          "venue": "台北信義威秀 10廳"
+        },
+        {
+          "datetime": "2026-11-10T19:20:00",
+          "venue": "台北信義威秀 10廳"
+        }
+      ]
+    },
+    {
+      "title": "革命練習曲",
+      "runtime": 101,
+      "section": "影迷嘉年華",
+      "sessions": [
+        {
+          "datetime": "2026-11-10T16:20:00",
+          "venue": "台北信義威秀 12廳"
+        },
+        {
+          "datetime": "2026-11-15T14:20:00",
+          "venue": "台北信義威秀 12廳"
+        }
+      ]
+    },
+    {
+      "title": "我蓋了一座小屋想妳",
+      "runtime": 78,
+      "section": "影迷嘉年華",
+      "sessions": [
+        {
+          "datetime": "2026-11-10T19:10:00",
+          "venue": "台北信義威秀 13廳"
+        },
+        {
+          "datetime": "2026-11-14T10:30:00",
+          "venue": "台北信義威秀 10廳"
+        }
+      ]
+    },
+    {
+      "title": "你不屬於這裡",
+      "runtime": 154,
+      "section": "影迷嘉年華",
+      "sessions": [
+        {
+          "datetime": "2026-11-11T13:30:00",
+          "venue": "台北信義威秀 10廳"
+        },
+        {
+          "datetime": "2026-11-15T18:40:00",
+          "venue": "台北信義威秀 10廳"
+        }
+      ]
+    },
+    {
+      "title": "熱帶莊園魅影＋影人出席",
+      "runtime": 105,
+      "section": "影迷嘉年華",
+      "sessions": [
+        {
+          "datetime": "2026-11-12T18:50:00",
+          "venue": "MUVIE TITAN"
+        },
+        {
+          "datetime": "2026-11-13T13:10:00",
+          "venue": "台北信義威秀 12廳"
+        }
+      ]
+    },
+    {
+      "title": "我們的救贖",
+      "runtime": 158,
+      "section": "影迷嘉年華",
+      "sessions": [
+        {
+          "datetime": "2026-11-12T18:50:00",
+          "venue": "台北信義威秀 13廳"
+        },
+        {
+          "datetime": "2026-11-15T20:30:00",
+          "venue": "MUVIE TITAN"
+        }
+      ]
+    },
+    {
+      "title": "崩塌之家",
+      "runtime": 130,
+      "section": "影迷嘉年華",
+      "sessions": [
+        {
+          "datetime": "2026-11-13T21:00:00",
+          "venue": "台北信義威秀 12廳"
+        },
+        {
+          "datetime": "2026-11-14T15:40:00",
+          "venue": "台北信義威秀 13廳"
+        },
+        {
+          "datetime": "2026-11-20T13:20:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "愛的對峙",
+      "runtime": 135,
+      "section": "影迷嘉年華",
+      "sessions": [
+        {
+          "datetime": "2026-11-15T10:30:00",
+          "venue": "台北信義威秀 10廳"
+        },
+        {
+          "datetime": "2026-11-17T16:20:00",
+          "venue": "MUVIE TITAN"
+        },
+        {
+          "datetime": "2026-11-21T12:40:00",
+          "venue": "台北信義威秀 10廳"
+        }
+      ]
+    },
+    {
+      "title": "愛到舞春＋影人出席",
+      "runtime": 122,
+      "section": "影迷嘉年華",
+      "sessions": [
+        {
+          "datetime": "2026-11-21T21:00:00",
+          "venue": "MUVIE TITAN"
+        }
+      ]
+    },
+    {
+      "title": "餘燼青春",
+      "runtime": 101,
+      "section": "影壇新勢力",
+      "sessions": [
+        {
+          "datetime": "2026-11-07T10:20:00",
+          "venue": "台北信義威秀 11廳"
+        },
+        {
+          "datetime": "2026-11-11T19:40:00",
+          "venue": "台北信義威秀 11廳"
+        }
+      ]
+    },
+    {
+      "title": "藍色是太陽的顏色",
+      "runtime": 110,
+      "section": "影壇新勢力",
+      "sessions": [
+        {
+          "datetime": "2026-11-08T10:20:00",
+          "venue": "台北信義威秀 10廳"
+        }
+      ]
+    },
+    {
+      "title": "親愛的不速之客",
+      "runtime": 99,
+      "section": "影壇新勢力",
+      "sessions": [
+        {
+          "datetime": "2026-11-08T15:20:00",
+          "venue": "台北信義威秀 11廳"
+        },
+        {
+          "datetime": "2026-11-13T15:20:00",
+          "venue": "台北信義威秀 11廳"
+        }
+      ]
+    },
+    {
+      "title": "破碎之後我們相擁",
+      "runtime": 121,
+      "section": "影壇新勢力",
+      "sessions": [
+        {
+          "datetime": "2026-11-08T21:20:00",
+          "venue": "台北信義威秀 13廳"
+        },
+        {
+          "datetime": "2026-11-16T13:50:00",
+          "venue": "台北信義威秀 12廳"
+        },
+        {
+          "datetime": "2026-11-19T18:30:00",
+          "venue": "台北信義威秀 12廳"
+        }
+      ]
+    },
+    {
+      "title": "當戀愛顯化時",
+      "runtime": 102,
+      "section": "影壇新勢力",
+      "sessions": [
+        {
+          "datetime": "2026-11-11T21:30:00",
+          "venue": "MUVIE TITAN"
+        },
+        {
+          "datetime": "2026-11-18T14:10:00",
+          "venue": "台北信義威秀 10廳"
+        },
+        {
+          "datetime": "2026-11-22T17:10:00",
+          "venue": "台北信義威秀 10廳"
+        }
+      ]
+    },
+    {
+      "title": "愛╳死╳藝術家",
+      "runtime": 102,
+      "section": "影壇新勢力",
+      "sessions": [
+        {
+          "datetime": "2026-11-11T21:40:00",
+          "venue": "台北信義威秀 12廳"
+        },
+        {
+          "datetime": "2026-11-13T13:40:00",
+          "venue": "台北信義威秀 10廳"
+        },
+        {
+          "datetime": "2026-11-22T15:00:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "行過微光之路",
+      "runtime": 101,
+      "section": "影壇新勢力",
+      "sessions": [
+        {
+          "datetime": "2026-11-14T11:00:00",
+          "venue": "台北信義威秀 13廳"
+        },
+        {
+          "datetime": "2026-11-19T18:40:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "藍色是太陽的顏色＋影人出席",
+      "runtime": 110,
+      "section": "影壇新勢力",
+      "sessions": [
+        {
+          "datetime": "2026-11-15T13:20:00",
+          "venue": "台北信義威秀 10廳"
+        },
+        {
+          "datetime": "2026-11-16T12:50:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "腥紅女爵",
+      "runtime": 119,
+      "section": "不設防地帶",
+      "sessions": [
+        {
+          "datetime": "2026-11-06T18:50:00",
+          "venue": "台北信義威秀 11廳"
+        },
+        {
+          "datetime": "2026-11-13T11:00:00",
+          "venue": "台北信義威秀 10廳"
+        }
+      ]
+    },
+    {
+      "title": "靈魂未知數",
+      "runtime": 141,
+      "section": "不設防地帶",
+      "sessions": [
+        {
+          "datetime": "2026-11-09T13:30:00",
+          "venue": "MUVIE TITAN"
+        },
+        {
+          "datetime": "2026-11-12T21:10:00",
+          "venue": "台北信義威秀 12廳"
+        },
+        {
+          "datetime": "2026-11-14T18:50:00",
+          "venue": "台北信義威秀 12廳"
+        }
+      ]
+    },
+    {
+      "title": "紅岩小鬼大激鬥",
+      "runtime": 91,
+      "section": "不設防地帶",
+      "sessions": [
+        {
+          "datetime": "2026-11-09T19:30:00",
+          "venue": "台北信義威秀 13廳"
+        },
+        {
+          "datetime": "2026-11-12T21:50:00",
+          "venue": "台北信義威秀 11廳"
+        },
+        {
+          "datetime": "2026-11-17T12:10:00",
+          "venue": "台北信義威秀 12廳"
+        }
+      ]
+    },
+    {
+      "title": "夢迴險路",
+      "runtime": 163,
+      "section": "不設防地帶",
+      "sessions": [
+        {
+          "datetime": "2026-11-12T18:40:00",
+          "venue": "台北信義威秀 10廳"
+        },
+        {
+          "datetime": "2026-11-16T11:10:00",
+          "venue": "MUVIE TITAN"
+        }
+      ]
+    },
+    {
+      "title": "人間壞格",
+      "runtime": 67,
+      "section": "不設防地帶",
+      "sessions": [
+        {
+          "datetime": "2026-11-12T22:00:00",
+          "venue": "台北信義威秀 10廳"
+        },
+        {
+          "datetime": "2026-11-16T15:10:00",
+          "venue": "台北信義威秀 10廳"
+        }
+      ]
+    },
+    {
+      "title": "最初的世界",
+      "runtime": 115,
+      "section": "亞洲之窗",
+      "sessions": [
+        {
+          "datetime": "2026-11-07T10:10:00",
+          "venue": "台北信義威秀 10廳"
+        }
+      ]
+    },
+    {
+      "title": "沙河下的祕密",
+      "runtime": 95,
+      "section": "亞洲之窗",
+      "sessions": [
+        {
+          "datetime": "2026-11-07T16:40:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "菲律賓女孩",
+      "runtime": 100,
+      "section": "亞洲之窗",
+      "sessions": [
+        {
+          "datetime": "2026-11-09T21:30:00",
+          "venue": "台北信義威秀 13廳"
+        },
+        {
+          "datetime": "2026-11-15T17:40:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "通靈少年神遊中",
+      "runtime": 119,
+      "section": "亞洲之窗",
+      "sessions": [
+        {
+          "datetime": "2026-11-12T16:10:00",
+          "venue": "台北信義威秀 10廳"
+        },
+        {
+          "datetime": "2026-11-21T13:00:00",
+          "venue": "台北信義威秀 12廳"
+        }
+      ]
+    },
+    {
+      "title": "迷霧中的大象",
+      "runtime": 108,
+      "section": "亞洲之窗",
+      "sessions": [
+        {
+          "datetime": "2026-11-13T21:20:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "燃燒幻夢",
+      "runtime": 118,
+      "section": "亞洲之窗",
+      "sessions": [
+        {
+          "datetime": "2026-11-14T16:20:00",
+          "venue": "台北信義威秀 12廳"
+        },
+        {
+          "datetime": "2026-11-17T13:50:00",
+          "venue": "台北信義威秀 10廳"
+        }
+      ]
+    },
+    {
+      "title": "失落殘響",
+      "runtime": 128,
+      "section": "亞洲之窗",
+      "sessions": [
+        {
+          "datetime": "2026-11-15T15:00:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "迷霧中的大象＋影人出席",
+      "runtime": 108,
+      "section": "亞洲之窗",
+      "sessions": [
+        {
+          "datetime": "2026-11-16T18:30:00",
+          "venue": "台北信義威秀 12廳"
+        },
+        {
+          "datetime": "2026-11-18T15:50:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "沙河下的祕密＋影人出席",
+      "runtime": 95,
+      "section": "亞洲之窗",
+      "sessions": [
+        {
+          "datetime": "2026-11-16T21:20:00",
+          "venue": "台北信義威秀 12廳"
+        },
+        {
+          "datetime": "2026-11-18T21:20:00",
+          "venue": "台北信義威秀 12廳"
+        }
+      ]
+    },
+    {
+      "title": "最初的世界＋影人出席",
+      "runtime": 115,
+      "section": "亞洲之窗",
+      "sessions": [
+        {
+          "datetime": "2026-11-17T16:20:00",
+          "venue": "台北信義威秀 10廳"
+        },
+        {
+          "datetime": "2026-11-18T19:00:00",
+          "venue": "台北信義威秀 10廳"
+        }
+      ]
+    },
+    {
+      "title": "果樹下的戀愛夢＋影人出席",
+      "runtime": 97,
+      "section": "亞洲之窗",
+      "sessions": [
+        {
+          "datetime": "2026-11-17T18:50:00",
+          "venue": "台北信義威秀 13廳"
+        },
+        {
+          "datetime": "2026-11-18T21:30:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "菲律賓女孩＋影人出席",
+      "runtime": 100,
+      "section": "亞洲之窗",
+      "sessions": [
+        {
+          "datetime": "2026-11-17T21:10:00",
+          "venue": "台北信義威秀 12廳"
+        }
+      ]
+    },
+    {
+      "title": "失落殘響＋影人出席",
+      "runtime": 128,
+      "section": "亞洲之窗",
+      "sessions": [
+        {
+          "datetime": "2026-11-18T18:30:00",
+          "venue": "台北信義威秀 13廳"
+        },
+        {
+          "datetime": "2026-11-19T13:20:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "事到如今還談什麼愛＋影人出席",
+      "runtime": 128,
+      "section": "日正當中",
+      "sessions": [
+        {
+          "datetime": "2026-11-07T15:10:00",
+          "venue": "台北信義威秀 11廳"
+        },
+        {
+          "datetime": "2026-11-08T10:20:00",
+          "venue": "台北信義威秀 11廳"
+        }
+      ]
+    },
+    {
+      "title": "無用之人",
+      "runtime": 109,
+      "section": "日正當中",
+      "sessions": [
+        {
+          "datetime": "2026-11-11T19:00:00",
+          "venue": "MUVIE TITAN"
+        },
+        {
+          "datetime": "2026-11-21T10:20:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "尼爾森先生，你殺過人嗎？",
+      "runtime": 116,
+      "section": "日正當中",
+      "sessions": [
+        {
+          "datetime": "2026-11-11T19:00:00",
+          "venue": "台北信義威秀 10廳"
+        },
+        {
+          "datetime": "2026-11-13T16:00:00",
+          "venue": "台北信義威秀 10廳"
+        }
+      ]
+    },
+    {
+      "title": "無人知曉的孩子們＋影人出席",
+      "runtime": 150,
+      "section": "日正當中",
+      "sessions": [
+        {
+          "datetime": "2026-11-14T18:20:00",
+          "venue": "MUVIE TITAN"
+        },
+        {
+          "datetime": "2026-11-15T20:20:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "當風吹來奈義町＋影人出席",
+      "runtime": 110,
+      "section": "日正當中",
+      "sessions": [
+        {
+          "datetime": "2026-11-14T21:00:00",
+          "venue": "台北信義威秀 13廳"
+        },
+        {
+          "datetime": "2026-11-15T13:50:00",
+          "venue": "MUVIE TITAN"
+        }
+      ]
+    },
+    {
+      "title": "富士子不能輸",
+      "runtime": 95,
+      "section": "日正當中",
+      "sessions": [
+        {
+          "datetime": "2026-11-15T10:50:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "富士子不能輸＋影人出席",
+      "runtime": 95,
+      "section": "日正當中",
+      "sessions": [
+        {
+          "datetime": "2026-11-17T18:40:00",
+          "venue": "台北信義威秀 12廳"
+        },
+        {
+          "datetime": "2026-11-18T15:10:00",
+          "venue": "台北信義威秀 12廳"
+        }
+      ]
+    },
+    {
+      "title": "事到如今還談什麼愛",
+      "runtime": 128,
+      "section": "日正當中",
+      "sessions": [
+        {
+          "datetime": "2026-11-18T16:00:00",
+          "venue": "台北信義威秀 11廳"
+        }
+      ]
+    },
+    {
+      "title": "無人知曉的孩子們",
+      "runtime": 150,
+      "section": "日正當中",
+      "sessions": [
+        {
+          "datetime": "2026-11-20T16:00:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "有用的人＋影人出席",
+      "runtime": 111,
+      "section": "罪與罰之外",
+      "sessions": [
+        {
+          "datetime": "2026-11-07T12:30:00",
+          "venue": "台北信義威秀 11廳"
+        }
+      ]
+    },
+    {
+      "title": "檢察追緝令（司法講堂）",
+      "runtime": 114,
+      "section": "罪與罰之外",
+      "sessions": [
+        {
+          "datetime": "2026-11-07T13:00:00",
+          "venue": "台北信義威秀 12廳"
+        }
+      ]
+    },
+    {
+      "title": "無處安放的青春（司法講堂）",
+      "runtime": 105,
+      "section": "罪與罰之外",
+      "sessions": [
+        {
+          "datetime": "2026-11-07T16:10:00",
+          "venue": "台北信義威秀 12廳"
+        }
+      ]
+    },
+    {
+      "title": "暗影天使（司法講堂）",
+      "runtime": 129,
+      "section": "罪與罰之外",
+      "sessions": [
+        {
+          "datetime": "2026-11-08T12:30:00",
+          "venue": "台北信義威秀 12廳"
+        }
+      ]
+    },
+    {
+      "title": "破碎十七（司法講堂）",
+      "runtime": 106,
+      "section": "罪與罰之外",
+      "sessions": [
+        {
+          "datetime": "2026-11-08T15:50:00",
+          "venue": "台北信義威秀 12廳"
+        }
+      ]
+    },
+    {
+      "title": "檢察追緝令＋影人出席",
+      "runtime": 114,
+      "section": "罪與罰之外",
+      "sessions": [
+        {
+          "datetime": "2026-11-08T21:00:00",
+          "venue": "台北信義威秀 12廳"
+        },
+        {
+          "datetime": "2026-11-10T14:20:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "首爾守護者（司法講堂）",
+      "runtime": 72,
+      "section": "罪與罰之外",
+      "sessions": [
+        {
+          "datetime": "2026-11-09T18:50:00",
+          "venue": "台北信義威秀 12廳"
+        }
+      ]
+    },
+    {
+      "title": "有用的人（司法講堂）",
+      "runtime": 111,
+      "section": "罪與罰之外",
+      "sessions": [
+        {
+          "datetime": "2026-11-10T18:30:00",
+          "venue": "台北信義威秀 12廳"
+        }
+      ]
+    },
+    {
+      "title": "無處安放的青春",
+      "runtime": 105,
+      "section": "罪與罰之外",
+      "sessions": [
+        {
+          "datetime": "2026-11-11T11:20:00",
+          "venue": "台北信義威秀 12廳"
+        }
+      ]
+    },
+    {
+      "title": "首爾守護者",
+      "runtime": 72,
+      "section": "罪與罰之外",
+      "sessions": [
+        {
+          "datetime": "2026-11-12T12:40:00",
+          "venue": "台北信義威秀 12廳"
+        }
+      ]
+    },
+    {
+      "title": "暗影天使",
+      "runtime": 129,
+      "section": "罪與罰之外",
+      "sessions": [
+        {
+          "datetime": "2026-11-15T20:40:00",
+          "venue": "台北信義威秀 11廳"
+        }
+      ]
+    },
+    {
+      "title": "【新世代短片集】＋影人出席",
+      "runtime": 80,
+      "section": "金馬✕柏林新世代",
+      "sessions": [
+        {
+          "datetime": "2026-11-07T10:30:00",
+          "venue": "台北信義威秀 12廳"
+        },
+        {
+          "datetime": "2026-11-13T18:50:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "家的形狀",
+      "runtime": 89,
+      "section": "金馬✕柏林新世代",
+      "sessions": [
+        {
+          "datetime": "2026-11-07T14:30:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "池畔的夏日憂傷",
+      "runtime": 91,
+      "section": "金馬✕柏林新世代",
+      "sessions": [
+        {
+          "datetime": "2026-11-08T13:20:00",
+          "venue": "台北信義威秀 11廳"
+        },
+        {
+          "datetime": "2026-11-12T22:00:00",
+          "venue": "台北信義威秀 13廳"
+        },
+        {
+          "datetime": "2026-11-18T14:00:00",
+          "venue": "台北信義威秀 11廳"
+        }
+      ]
+    },
+    {
+      "title": "家的形狀＋影人出席",
+      "runtime": 89,
+      "section": "金馬✕柏林新世代",
+      "sessions": [
+        {
+          "datetime": "2026-11-11T16:00:00",
+          "venue": "台北信義威秀 12廳"
+        },
+        {
+          "datetime": "2026-11-13T18:30:00",
+          "venue": "台北信義威秀 12廳"
+        }
+      ]
+    },
+    {
+      "title": "生命中最美好的夏令營",
+      "runtime": 106,
+      "section": "金馬✕柏林新世代",
+      "sessions": [
+        {
+          "datetime": "2026-11-14T15:20:00",
+          "venue": "台北信義威秀 10廳"
+        },
+        {
+          "datetime": "2026-11-19T14:20:00",
+          "venue": "台北信義威秀 10廳"
+        }
+      ]
+    },
+    {
+      "title": "以你的記憶審判我",
+      "runtime": 122,
+      "section": "日常酷兒",
+      "sessions": [
+        {
+          "datetime": "2026-11-06T21:20:00",
+          "venue": "台北信義威秀 11廳"
+        },
+        {
+          "datetime": "2026-11-11T19:00:00",
+          "venue": "台北信義威秀 13廳"
+        },
+        {
+          "datetime": "2026-11-19T11:20:00",
+          "venue": "台北信義威秀 11廳"
+        }
+      ]
+    },
+    {
+      "title": "裝扮遊戲",
+      "runtime": 80,
+      "section": "日常酷兒",
+      "sessions": [
+        {
+          "datetime": "2026-11-07T12:40:00",
+          "venue": "台北信義威秀 10廳"
+        },
+        {
+          "datetime": "2026-11-13T11:10:00",
+          "venue": "台北信義威秀 12廳"
+        },
+        {
+          "datetime": "2026-11-18T21:50:00",
+          "venue": "台北信義威秀 10廳"
+        }
+      ]
+    },
+    {
+      "title": "超派妖姬救地球",
+      "runtime": 90,
+      "section": "日常酷兒",
+      "sessions": [
+        {
+          "datetime": "2026-11-09T12:00:00",
+          "venue": "台北信義威秀 10廳"
+        },
+        {
+          "datetime": "2026-11-13T21:30:00",
+          "venue": "台北信義威秀 11廳"
+        },
+        {
+          "datetime": "2026-11-14T13:10:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "高檔貨",
+      "runtime": 102,
+      "section": "日常酷兒",
+      "sessions": [
+        {
+          "datetime": "2026-11-10T21:30:00",
+          "venue": "台北信義威秀 11廳"
+        },
+        {
+          "datetime": "2026-11-13T13:00:00",
+          "venue": "台北信義威秀 11廳"
+        },
+        {
+          "datetime": "2026-11-22T12:40:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "紐約同志情與慾",
+      "runtime": 97,
+      "section": "日常酷兒",
+      "sessions": [
+        {
+          "datetime": "2026-11-10T21:40:00",
+          "venue": "台北信義威秀 12廳"
+        },
+        {
+          "datetime": "2026-11-18T16:20:00",
+          "venue": "MUVIE TITAN"
+        },
+        {
+          "datetime": "2026-11-22T18:40:00",
+          "venue": "台北信義威秀 12廳"
+        }
+      ]
+    },
+    {
+      "title": "男優阿虎",
+      "runtime": 126,
+      "section": "日常酷兒",
+      "sessions": [
+        {
+          "datetime": "2026-11-13T15:50:00",
+          "venue": "台北信義威秀 12廳"
+        },
+        {
+          "datetime": "2026-11-14T21:00:00",
+          "venue": "台北信義威秀 11廳"
+        }
+      ]
+    },
+    {
+      "title": "跨出溫室的愛戀",
+      "runtime": 103,
+      "section": "日常酷兒",
+      "sessions": [
+        {
+          "datetime": "2026-11-14T18:50:00",
+          "venue": "台北信義威秀 13廳"
+        },
+        {
+          "datetime": "2026-11-20T14:50:00",
+          "venue": "台北信義威秀 10廳"
+        }
+      ]
+    },
+    {
+      "title": "綠洲合唱團：莫帶憤怒回首",
+      "runtime": 122,
+      "section": "搖滾再放送",
+      "sessions": [
+        {
+          "datetime": "2026-11-08T16:00:00",
+          "venue": "MUVIE TITAN"
+        },
+        {
+          "datetime": "2026-11-10T10:40:00",
+          "venue": "MUVIE TITAN"
+        },
+        {
+          "datetime": "2026-11-12T16:10:00",
+          "venue": "MUVIE TITAN"
+        },
+        {
+          "datetime": "2026-11-13T21:10:00",
+          "venue": "MUVIE TITAN"
+        }
+      ]
+    },
+    {
+      "title": "世界上最寂寞的藍調",
+      "runtime": 86,
+      "section": "搖滾再放送",
+      "sessions": [
+        {
+          "datetime": "2026-11-08T22:00:00",
+          "venue": "台北信義威秀 11廳"
+        },
+        {
+          "datetime": "2026-11-11T13:00:00",
+          "venue": "台北信義威秀 11廳"
+        },
+        {
+          "datetime": "2026-11-15T13:00:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "Pulp：安可要唱哪一首",
+      "runtime": 99,
+      "section": "搖滾再放送",
+      "sessions": [
+        {
+          "datetime": "2026-11-09T16:30:00",
+          "venue": "MUVIE TITAN"
+        },
+        {
+          "datetime": "2026-11-13T19:00:00",
+          "venue": "MUVIE TITAN"
+        }
+      ]
+    },
+    {
+      "title": "我就愛搖滾",
+      "runtime": 111,
+      "section": "搖滾再放送",
+      "sessions": [
+        {
+          "datetime": "2026-11-11T21:30:00",
+          "venue": "台北信義威秀 10廳"
+        },
+        {
+          "datetime": "2026-11-16T11:20:00",
+          "venue": "台北信義威秀 12廳"
+        },
+        {
+          "datetime": "2026-11-22T14:40:00",
+          "venue": "台北信義威秀 10廳"
+        }
+      ]
+    },
+    {
+      "title": "肚皮拉警報",
+      "runtime": 76,
+      "section": "奇幻特快車",
+      "sessions": [
+        {
+          "datetime": "2026-11-06T22:20:00",
+          "venue": "MUVIE TITAN"
+        },
+        {
+          "datetime": "2026-11-16T16:50:00",
+          "venue": "台北信義威秀 10廳"
+        },
+        {
+          "datetime": "2026-11-22T19:30:00",
+          "venue": "台北信義威秀 10廳"
+        }
+      ]
+    },
+    {
+      "title": "坂本日常",
+      "runtime": 129,
+      "section": "奇幻特快車",
+      "sessions": [
+        {
+          "datetime": "2026-11-07T21:10:00",
+          "venue": "MUVIE TITAN"
+        },
+        {
+          "datetime": "2026-11-10T14:50:00",
+          "venue": "台北信義威秀 11廳"
+        },
+        {
+          "datetime": "2026-11-22T16:10:00",
+          "venue": "台北信義威秀 11廳"
+        }
+      ]
+    },
+    {
+      "title": "終極殺鎮",
+      "runtime": 91,
+      "section": "奇幻特快車",
+      "sessions": [
+        {
+          "datetime": "2026-11-08T18:50:00",
+          "venue": "台北信義威秀 12廳"
+        },
+        {
+          "datetime": "2026-11-12T14:30:00",
+          "venue": "台北信義威秀 12廳"
+        },
+        {
+          "datetime": "2026-11-17T21:30:00",
+          "venue": "MUVIE TITAN"
+        }
+      ]
+    },
+    {
+      "title": "瘦怨",
+      "runtime": 112,
+      "section": "奇幻特快車",
+      "sessions": [
+        {
+          "datetime": "2026-11-08T21:40:00",
+          "venue": "台北信義威秀 10廳"
+        },
+        {
+          "datetime": "2026-11-10T13:50:00",
+          "venue": "台北信義威秀 12廳"
+        },
+        {
+          "datetime": "2026-11-22T16:10:00",
+          "venue": "台北信義威秀 12廳"
+        }
+      ]
+    },
+    {
+      "title": "暗夜魔嬰",
+      "runtime": 92,
+      "section": "奇幻特快車",
+      "sessions": [
+        {
+          "datetime": "2026-11-09T18:40:00",
+          "venue": "台北信義威秀 10廳"
+        },
+        {
+          "datetime": "2026-11-15T21:50:00",
+          "venue": "台北信義威秀 10廳"
+        },
+        {
+          "datetime": "2026-11-18T13:00:00",
+          "venue": "台北信義威秀 12廳"
+        }
+      ]
+    },
+    {
+      "title": "鼠門秀",
+      "runtime": 95,
+      "section": "奇幻特快車",
+      "sessions": [
+        {
+          "datetime": "2026-11-11T15:00:00",
+          "venue": "台北信義威秀 11廳"
+        },
+        {
+          "datetime": "2026-11-22T18:50:00",
+          "venue": "台北信義威秀 11廳"
+        }
+      ]
+    },
+    {
+      "title": "就是柳柳的他",
+      "runtime": 105,
+      "section": "奇幻特快車",
+      "sessions": [
+        {
+          "datetime": "2026-11-17T19:10:00",
+          "venue": "MUVIE TITAN"
+        },
+        {
+          "datetime": "2026-11-19T20:50:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "牧一：女人村傳奇＋影人出席",
+      "runtime": 93,
+      "section": "奇幻特快車",
+      "sessions": [
+        {
+          "datetime": "2026-11-17T19:10:00",
+          "venue": "台北信義威秀 10廳"
+        },
+        {
+          "datetime": "2026-11-18T11:40:00",
+          "venue": "台北信義威秀 10廳"
+        }
+      ]
+    },
+    {
+      "title": "克里斯馬克：未來式鄉愁＋影人出席",
+      "runtime": 76,
+      "section": "經典影事",
+      "sessions": [
+        {
+          "datetime": "2026-11-07T16:50:00",
+          "venue": "台北信義威秀 10廳"
+        }
+      ]
+    },
+    {
+      "title": "凡爾賽拜金女",
+      "runtime": 122,
+      "section": "經典影事",
+      "sessions": [
+        {
+          "datetime": "2026-11-09T21:20:00",
+          "venue": "台北信義威秀 12廳"
+        },
+        {
+          "datetime": "2026-11-14T12:40:00",
+          "venue": "MUVIE TITAN"
+        },
+        {
+          "datetime": "2026-11-19T13:10:00",
+          "venue": "MUVIE TITAN"
+        }
+      ]
+    },
+    {
+      "title": "理性與感性",
+      "runtime": 136,
+      "section": "經典影事",
+      "sessions": [
+        {
+          "datetime": "2026-11-10T21:20:00",
+          "venue": "MUVIE TITAN"
+        },
+        {
+          "datetime": "2026-11-15T11:00:00",
+          "venue": "MUVIE TITAN"
+        },
+        {
+          "datetime": "2026-11-20T10:50:00",
+          "venue": "MUVIE TITAN"
+        }
+      ]
+    },
+    {
+      "title": "盜夢偵探",
+      "runtime": 90,
+      "section": "經典影事",
+      "sessions": [
+        {
+          "datetime": "2026-11-12T10:30:00",
+          "venue": "MUVIE TITAN"
+        },
+        {
+          "datetime": "2026-11-14T22:00:00",
+          "venue": "MUVIE TITAN"
+        },
+        {
+          "datetime": "2026-11-21T13:30:00",
+          "venue": "MUVIE TITAN"
+        }
+      ]
+    },
+    {
+      "title": "克里斯馬克：未來式鄉愁",
+      "runtime": 76,
+      "section": "經典影事",
+      "sessions": [
+        {
+          "datetime": "2026-11-12T12:10:00",
+          "venue": "台北信義威秀 11廳"
+        }
+      ]
+    },
+    {
+      "title": "南國再見，南國＋影人出席",
+      "runtime": 112,
+      "section": "經典影事",
+      "sessions": [
+        {
+          "datetime": "2026-11-14T15:20:00",
+          "venue": "MUVIE TITAN"
+        }
+      ]
+    },
+    {
+      "title": "蝶變",
+      "runtime": 89,
+      "section": "經典影事",
+      "sessions": [
+        {
+          "datetime": "2026-11-16T16:50:00",
+          "venue": "台北信義威秀 11廳"
+        }
+      ]
+    },
+    {
+      "title": "南國再見，南國",
+      "runtime": 112,
+      "section": "經典影事",
+      "sessions": [
+        {
+          "datetime": "2026-11-16T17:30:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "鏡頭之外：凡爾賽拜金女",
+      "runtime": 87,
+      "section": "經典影事",
+      "sessions": [
+        {
+          "datetime": "2026-11-16T20:00:00",
+          "venue": "台北信義威秀 13廳"
+        },
+        {
+          "datetime": "2026-11-19T16:40:00",
+          "venue": "台北信義威秀 10廳"
+        }
+      ]
+    },
+    {
+      "title": "蝶變＋影人出席",
+      "runtime": 89,
+      "section": "經典影事",
+      "sessions": [
+        {
+          "datetime": "2026-11-17T21:20:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "大象",
+      "runtime": 81,
+      "section": "電影如何成為我們",
+      "sessions": [
+        {
+          "datetime": "2026-11-09T15:20:00",
+          "venue": "台北信義威秀 12廳"
+        }
+      ]
+    },
+    {
+      "title": "追逐蝴蝶",
+      "runtime": 118,
+      "section": "電影如何成為我們",
+      "sessions": [
+        {
+          "datetime": "2026-11-10T12:20:00",
+          "venue": "台北信義威秀 11廳"
+        }
+      ]
+    },
+    {
+      "title": "南特傑克",
+      "runtime": 120,
+      "section": "電影如何成為我們",
+      "sessions": [
+        {
+          "datetime": "2026-11-11T16:30:00",
+          "venue": "台北信義威秀 10廳"
+        },
+        {
+          "datetime": "2026-11-15T16:30:00",
+          "venue": "台北信義威秀 12廳"
+        }
+      ]
+    },
+    {
+      "title": "尤里西斯生命之旅",
+      "runtime": 175,
+      "section": "電影如何成為我們",
+      "sessions": [
+        {
+          "datetime": "2026-11-12T12:40:00",
+          "venue": "MUVIE TITAN"
+        }
+      ]
+    },
+    {
+      "title": "櫻桃的滋味",
+      "runtime": 99,
+      "section": "電影如何成為我們",
+      "sessions": [
+        {
+          "datetime": "2026-11-14T10:30:00",
+          "venue": "台北信義威秀 12廳"
+        }
+      ]
+    },
+    {
+      "title": "追逐蝴蝶（策展人座談）",
+      "runtime": 118,
+      "section": "電影如何成為我們",
+      "sessions": [
+        {
+          "datetime": "2026-11-14T12:20:00",
+          "venue": "台北信義威秀 10廳"
+        }
+      ]
+    },
+    {
+      "title": "尤里西斯生命之旅（策展人座談）",
+      "runtime": 175,
+      "section": "電影如何成為我們",
+      "sessions": [
+        {
+          "datetime": "2026-11-15T10:20:00",
+          "venue": "台北信義威秀 12廳"
+        }
+      ]
+    },
+    {
+      "title": "大象（策展人座談）",
+      "runtime": 81,
+      "section": "電影如何成為我們",
+      "sessions": [
+        {
+          "datetime": "2026-11-15T18:20:00",
+          "venue": "台北信義威秀 11廳"
+        }
+      ]
+    },
+    {
+      "title": "豬與軍艦",
+      "runtime": 108,
+      "section": "致敬：今村昌平",
+      "sessions": [
+        {
+          "datetime": "2026-11-06T21:30:00",
+          "venue": "台北信義威秀 10廳"
+        },
+        {
+          "datetime": "2026-11-17T14:10:00",
+          "venue": "台北信義威秀 11廳"
+        }
+      ]
+    },
+    {
+      "title": "日本昆蟲記",
+      "runtime": 123,
+      "section": "致敬：今村昌平",
+      "sessions": [
+        {
+          "datetime": "2026-11-07T19:00:00",
+          "venue": "台北信義威秀 12廳"
+        },
+        {
+          "datetime": "2026-11-16T14:20:00",
+          "venue": "台北信義威秀 11廳"
+        },
+        {
+          "datetime": "2026-11-22T10:30:00",
+          "venue": "台北信義威秀 11廳"
+        }
+      ]
+    },
+    {
+      "title": "赤色殺意",
+      "runtime": 150,
+      "section": "致敬：今村昌平",
+      "sessions": [
+        {
+          "datetime": "2026-11-07T21:10:00",
+          "venue": "台北信義威秀 11廳"
+        },
+        {
+          "datetime": "2026-11-19T10:50:00",
+          "venue": "台北信義威秀 12廳"
+        }
+      ]
+    },
+    {
+      "title": "人類學入門",
+      "runtime": 128,
+      "section": "致敬：今村昌平",
+      "sessions": [
+        {
+          "datetime": "2026-11-09T12:20:00",
+          "venue": "台北信義威秀 11廳"
+        },
+        {
+          "datetime": "2026-11-16T18:50:00",
+          "venue": "台北信義威秀 11廳"
+        },
+        {
+          "datetime": "2026-11-21T15:50:00",
+          "venue": "台北信義威秀 11廳"
+        }
+      ]
+    },
+    {
+      "title": "黑雨",
+      "runtime": 122,
+      "section": "致敬：今村昌平",
+      "sessions": [
+        {
+          "datetime": "2026-11-10T16:00:00",
+          "venue": "MUVIE TITAN"
+        }
+      ]
+    },
+    {
+      "title": "我要復仇",
+      "runtime": 141,
+      "section": "致敬：今村昌平",
+      "sessions": [
+        {
+          "datetime": "2026-11-11T13:30:00",
+          "venue": "MUVIE TITAN"
+        }
+      ]
+    },
+    {
+      "title": "鰻魚",
+      "runtime": 117,
+      "section": "致敬：今村昌平",
+      "sessions": [
+        {
+          "datetime": "2026-11-11T16:30:00",
+          "venue": "MUVIE TITAN"
+        },
+        {
+          "datetime": "2026-11-18T18:30:00",
+          "venue": "MUVIE TITAN"
+        }
+      ]
+    },
+    {
+      "title": "豬與軍艦＋影人出席",
+      "runtime": 108,
+      "section": "致敬：今村昌平",
+      "sessions": [
+        {
+          "datetime": "2026-11-12T18:50:00",
+          "venue": "台北信義威秀 11廳"
+        }
+      ]
+    },
+    {
+      "title": "紅橋下的暖流＋影人出席",
+      "runtime": 119,
+      "section": "致敬：今村昌平",
+      "sessions": [
+        {
+          "datetime": "2026-11-13T18:30:00",
+          "venue": "台北信義威秀 11廳"
+        }
+      ]
+    },
+    {
+      "title": "黑雨＋影人出席",
+      "runtime": 122,
+      "section": "致敬：今村昌平",
+      "sessions": [
+        {
+          "datetime": "2026-11-14T12:40:00",
+          "venue": "台北信義威秀 12廳"
+        }
+      ]
+    },
+    {
+      "title": "我要復仇＋影人出席",
+      "runtime": 141,
+      "section": "致敬：今村昌平",
+      "sessions": [
+        {
+          "datetime": "2026-11-15T16:50:00",
+          "venue": "MUVIE TITAN"
+        }
+      ]
+    },
+    {
+      "title": "紅橋下的暖流",
+      "runtime": 119,
+      "section": "致敬：今村昌平",
+      "sessions": [
+        {
+          "datetime": "2026-11-19T16:00:00",
+          "venue": "台北信義威秀 11廳"
+        },
+        {
+          "datetime": "2026-11-22T21:00:00",
+          "venue": "台北信義威秀 11廳"
+        }
+      ]
+    },
+    {
+      "title": "赤色殺意＋影人出席",
+      "runtime": 150,
+      "section": "致敬：今村昌平",
+      "sessions": [
+        {
+          "datetime": "2026-11-21T18:30:00",
+          "venue": "台北信義威秀 11廳"
+        }
+      ]
+    },
+    {
+      "title": "死亡密碼",
+      "runtime": 84,
+      "section": "遇見大師",
+      "sessions": [
+        {
+          "datetime": "2026-11-06T22:00:00",
+          "venue": "台北信義威秀 13廳"
+        },
+        {
+          "datetime": "2026-11-08T18:40:00",
+          "venue": "MUVIE TITAN"
+        },
+        {
+          "datetime": "2026-11-16T15:40:00",
+          "venue": "台北信義威秀 13廳"
+        }
+      ]
+    },
+    {
+      "title": "笑之大學",
+      "runtime": 121,
+      "section": "遇見大師",
+      "sessions": [
+        {
+          "datetime": "2026-11-09T21:20:00",
+          "venue": "台北信義威秀 11廳"
+        },
+        {
+          "datetime": "2026-11-19T13:50:00",
+          "venue": "台北信義威秀 12廳"
+        }
+      ]
+    },
+    {
+      "title": "黑天鵝",
+      "runtime": 108,
+      "section": "遇見大師",
+      "sessions": [
+        {
+          "datetime": "2026-11-10T16:50:00",
+          "venue": "台北信義威秀 10廳"
+        }
+      ]
+    },
+    {
+      "title": "駭人怪物",
+      "runtime": 120,
+      "section": "遇見大師",
+      "sessions": [
+        {
+          "datetime": "2026-11-10T21:10:00",
+          "venue": "台北信義威秀 10廳"
+        },
+        {
+          "datetime": "2026-11-13T11:00:00",
+          "venue": "MUVIE TITAN"
+        }
+      ]
+    },
+    {
+      "title": "非常母親",
+      "runtime": 129,
+      "section": "遇見大師",
+      "sessions": [
+        {
+          "datetime": "2026-11-13T13:40:00",
+          "venue": "MUVIE TITAN"
+        }
+      ]
+    },
+    {
+      "title": "綿羊偵探團＋影人出席",
+      "runtime": 109,
+      "section": "遇見大師",
+      "sessions": [
+        {
+          "datetime": "2026-11-14T17:40:00",
+          "venue": "台北信義威秀 10廳"
+        }
+      ]
+    },
+    {
+      "title": "笑之大學＋影人出席",
+      "runtime": 121,
+      "section": "遇見大師",
+      "sessions": [
+        {
+          "datetime": "2026-11-16T14:30:00",
+          "venue": "MUVIE TITAN"
+        }
+      ]
+    },
+    {
+      "title": "黑天鵝＋影人出席",
+      "runtime": 108,
+      "section": "遇見大師",
+      "sessions": [
+        {
+          "datetime": "2026-11-16T18:10:00",
+          "venue": "MUVIE TITAN"
+        }
+      ]
+    },
+    {
+      "title": "非常母親＋影人出席",
+      "runtime": 129,
+      "section": "遇見大師",
+      "sessions": [
+        {
+          "datetime": "2026-11-21T10:10:00",
+          "venue": "MUVIE TITAN"
+        }
+      ]
+    },
+    {
+      "title": "駭人怪物＋影人出席",
+      "runtime": 120,
+      "section": "遇見大師",
+      "sessions": [
+        {
+          "datetime": "2026-11-22T10:30:00",
+          "venue": "MUVIE TITAN"
+        }
+      ]
+    }
+  ]
+}

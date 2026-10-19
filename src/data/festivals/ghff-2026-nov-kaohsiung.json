@@ -1,0 +1,70 @@
+{
+    "id": "ghff-2026-nov-kaohsiung",
+    "name": "2026 金馬影展（高雄）",
+    "venue": "高雄大遠百威秀 11廳",
+    "year": 2026,
+    "month": 11,
+    "order": 3,
+    "movies": [
+      {
+        "title": "首爾守護者",
+        "runtime": 72,
+        "sessions": [
+          {
+            "datetime": "2026-11-14T11:00:00",
+            "venue": "高雄大遠百威秀 11廳"
+          }
+        ]
+      },
+      {
+        "title": "有用的人（司法講堂）",
+        "runtime": 111,
+        "sessions": [
+          {
+            "datetime": "2026-11-14T12:40:00",
+            "venue": "高雄大遠百威秀 11廳"
+          }
+        ]
+      },
+      {
+        "title": "暗影天使（司法講堂）",
+        "runtime": 129,
+        "sessions": [
+          {
+            "datetime": "2026-11-14T15:50:00",
+            "venue": "高雄大遠百威秀 11廳"
+          }
+        ]
+      },
+      {
+        "title": "檢察追緝令",
+        "runtime": 114,
+        "sessions": [
+          {
+            "datetime": "2026-11-15T12:00:00",
+            "venue": "高雄大遠百威秀 11廳"
+          }
+        ]
+      },
+      {
+        "title": "無處安放的青春",
+        "runtime": 105,
+        "sessions": [
+          {
+            "datetime": "2026-11-15T14:30:00",
+            "venue": "高雄大遠百威秀 11廳"
+          }
+        ]
+      },
+      {
+        "title": "破碎十七",
+        "runtime": 106,
+        "sessions": [
+          {
+            "datetime": "2026-11-15T16:50:00",
+            "venue": "高雄大遠百威秀 11廳"
+          }
+        ]
+      }
+    ]
+  }

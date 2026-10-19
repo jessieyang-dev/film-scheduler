@@ -1,0 +1,387 @@
+{
+    "id": "ghff-classic-2026-taichung",
+    "name": "2026 金馬經典影展（台中）",
+    "hidden": true,
+    "venue": "台中 iFG遠雄廣場威秀 6廳",
+    "year": 2026,
+    "month": 8,
+    "movies": [
+      {
+        "title": "壞種",
+        "runtime": 86,
+        "year": 1934,
+        "sessions": [
+          {
+            "datetime": "2026-08-06T18:00:00",
+            "venue": "台中 iFG遠雄廣場威秀 6廳"
+          }
+        ]
+      },
+      {
+        "title": "荳蔻年華",
+        "runtime": 100,
+        "year": 1942,
+        "sessions": [
+          {
+            "datetime": "2026-08-05T18:00:00",
+            "venue": "台中 iFG遠雄廣場威秀 6廳"
+          },
+          {
+            "datetime": "2026-08-13T20:50:00",
+            "venue": "台中 iFG遠雄廣場威秀 6廳"
+          }
+        ]
+      },
+      {
+        "title": "開羅諜報戰",
+        "runtime": 96,
+        "year": 1943,
+        "sessions": [
+          {
+            "datetime": "2026-08-12T18:00:00",
+            "venue": "台中 iFG遠雄廣場威秀 6廳"
+          }
+        ]
+      },
+      {
+        "title": "雙重保險＋映後座談",
+        "runtime": 137,
+        "year": 1944,
+        "sessions": [
+          {
+            "datetime": "2026-08-08T12:10:00",
+            "venue": "台中 iFG遠雄廣場威秀 6廳"
+          }
+        ]
+      },
+      {
+        "title": "雙重保險",
+        "runtime": 107,
+        "year": 1944,
+        "sessions": [
+          {
+            "datetime": "2026-08-16T16:20:00",
+            "venue": "台中 iFG遠雄廣場威秀 6廳"
+          }
+        ]
+      },
+      {
+        "title": "失去的週末",
+        "runtime": 101,
+        "year": 1945,
+        "sessions": [
+          {
+            "datetime": "2026-08-08T10:00:00",
+            "venue": "台中 iFG遠雄廣場威秀 6廳"
+          },
+          {
+            "datetime": "2026-08-14T20:30:00",
+            "venue": "台中 iFG遠雄廣場威秀 6廳"
+          }
+        ]
+      },
+      {
+        "title": "柏林豔史",
+        "runtime": 116,
+        "year": 1948,
+        "sessions": [
+          {
+            "datetime": "2026-08-06T15:30:00",
+            "venue": "台中 iFG遠雄廣場威秀 6廳"
+          },
+          {
+            "datetime": "2026-08-15T10:00:00",
+            "venue": "台中 iFG遠雄廣場威秀 6廳"
+          }
+        ]
+      },
+      {
+        "title": "璇宮艷舞",
+        "runtime": 106,
+        "year": 1948,
+        "sessions": [
+          {
+            "datetime": "2026-08-11T18:00:00",
+            "venue": "台中 iFG遠雄廣場威秀 6廳"
+          }
+        ]
+      },
+      {
+        "title": "日落大道＋映後座談",
+        "runtime": 140,
+        "year": 1950,
+        "sessions": [
+          {
+            "datetime": "2026-08-15T12:30:00",
+            "venue": "台中 iFG遠雄廣場威秀 6廳"
+          }
+        ]
+      },
+      {
+        "title": "日落大道",
+        "runtime": 110,
+        "year": 1950,
+        "sessions": [
+          {
+            "datetime": "2026-08-07T20:40:00",
+            "venue": "台中 iFG遠雄廣場威秀 6廳"
+          }
+        ]
+      },
+      {
+        "title": "倒扣的王牌＋映後座談",
+        "runtime": 141,
+        "year": 1951,
+        "sessions": [
+          {
+            "datetime": "2026-08-16T10:00:00",
+            "venue": "台中 iFG遠雄廣場威秀 6廳"
+          }
+        ]
+      },
+      {
+        "title": "倒扣的王牌",
+        "runtime": 111,
+        "year": 1951,
+        "sessions": [
+          {
+            "datetime": "2026-08-10T15:30:00",
+            "venue": "台中 iFG遠雄廣場威秀 6廳"
+          }
+        ]
+      },
+      {
+        "title": "戰地軍魂",
+        "runtime": 120,
+        "year": 1953,
+        "sessions": [
+          {
+            "datetime": "2026-08-08T20:30:00",
+            "venue": "台中 iFG遠雄廣場威秀 6廳"
+          },
+          {
+            "datetime": "2026-08-14T15:30:00",
+            "venue": "台中 iFG遠雄廣場威秀 6廳"
+          }
+        ]
+      },
+      {
+        "title": "龍鳳配",
+        "runtime": 113,
+        "year": 1954,
+        "sessions": [
+          {
+            "datetime": "2026-08-09T10:00:00",
+            "venue": "台中 iFG遠雄廣場威秀 6廳"
+          },
+          {
+            "datetime": "2026-08-11T20:20:00",
+            "venue": "台中 iFG遠雄廣場威秀 6廳"
+          }
+        ]
+      },
+      {
+        "title": "七年之癢",
+        "runtime": 104,
+        "year": 1955,
+        "sessions": [
+          {
+            "datetime": "2026-08-09T12:30:00",
+            "venue": "台中 iFG遠雄廣場威秀 6廳"
+          },
+          {
+            "datetime": "2026-08-15T20:40:00",
+            "venue": "台中 iFG遠雄廣場威秀 6廳"
+          }
+        ]
+      },
+      {
+        "title": "壯志凌雲",
+        "runtime": 135,
+        "year": 1957,
+        "sessions": [
+          {
+            "datetime": "2026-08-12T20:10:00",
+            "venue": "台中 iFG遠雄廣場威秀 6廳"
+          }
+        ]
+      },
+      {
+        "title": "黃昏之戀",
+        "runtime": 130,
+        "year": 1957,
+        "sessions": [
+          {
+            "datetime": "2026-08-06T20:00:00",
+            "venue": "台中 iFG遠雄廣場威秀 6廳"
+          },
+          {
+            "datetime": "2026-08-11T15:20:00",
+            "venue": "台中 iFG遠雄廣場威秀 6廳"
+          }
+        ]
+      },
+      {
+        "title": "情婦",
+        "runtime": 116,
+        "year": 1957,
+        "sessions": [
+          {
+            "datetime": "2026-08-08T18:00:00",
+            "venue": "台中 iFG遠雄廣場威秀 6廳"
+          },
+          {
+            "datetime": "2026-08-14T18:00:00",
+            "venue": "台中 iFG遠雄廣場威秀 6廳"
+          }
+        ]
+      },
+      {
+        "title": "熱情如火＋映後座談",
+        "runtime": 152,
+        "year": 1959,
+        "sessions": [
+          {
+            "datetime": "2026-08-08T15:00:00",
+            "venue": "台中 iFG遠雄廣場威秀 6廳"
+          }
+        ]
+      },
+      {
+        "title": "熱情如火",
+        "runtime": 122,
+        "year": 1959,
+        "sessions": [
+          {
+            "datetime": "2026-08-16T18:40:00",
+            "venue": "台中 iFG遠雄廣場威秀 6廳"
+          }
+        ]
+      },
+      {
+        "title": "公寓春光＋映後座談",
+        "runtime": 156,
+        "year": 1960,
+        "sessions": [
+          {
+            "datetime": "2026-08-15T15:20:00",
+            "venue": "台中 iFG遠雄廣場威秀 6廳"
+          }
+        ]
+      },
+      {
+        "title": "公寓春光",
+        "runtime": 126,
+        "year": 1960,
+        "sessions": [
+          {
+            "datetime": "2026-08-09T17:20:00",
+            "venue": "台中 iFG遠雄廣場威秀 6廳"
+          }
+        ]
+      },
+      {
+        "title": "一二三＋映後座談",
+        "runtime": 134,
+        "year": 1961,
+        "sessions": [
+          {
+            "datetime": "2026-08-07T18:00:00",
+            "venue": "台中 iFG遠雄廣場威秀 6廳"
+          }
+        ]
+      },
+      {
+        "title": "一二三",
+        "runtime": 104,
+        "year": 1961,
+        "sessions": [
+          {
+            "datetime": "2026-08-15T18:30:00",
+            "venue": "台中 iFG遠雄廣場威秀 6廳"
+          }
+        ]
+      },
+      {
+        "title": "愛瑪姑娘",
+        "runtime": 147,
+        "year": 1963,
+        "sessions": [
+          {
+            "datetime": "2026-08-09T20:00:00",
+            "venue": "台中 iFG遠雄廣場威秀 6廳"
+          },
+          {
+            "datetime": "2026-08-13T15:00:00",
+            "venue": "台中 iFG遠雄廣場威秀 6廳"
+          }
+        ]
+      },
+      {
+        "title": "紅唇香吻",
+        "runtime": 125,
+        "year": 1964,
+        "sessions": [
+          {
+            "datetime": "2026-08-10T20:20:00",
+            "venue": "台中 iFG遠雄廣場威秀 6廳"
+          }
+        ]
+      },
+      {
+        "title": "飛來福",
+        "runtime": 126,
+        "year": 1966,
+        "sessions": [
+          {
+            "datetime": "2026-08-05T20:10:00",
+            "venue": "台中 iFG遠雄廣場威秀 6廳"
+          }
+        ]
+      },
+      {
+        "title": "神探福爾摩斯",
+        "runtime": 125,
+        "year": 1970,
+        "sessions": [
+          {
+            "datetime": "2026-08-09T14:40:00",
+            "venue": "台中 iFG遠雄廣場威秀 6廳"
+          }
+        ]
+      },
+      {
+        "title": "兩代情",
+        "runtime": 144,
+        "year": 1972,
+        "sessions": [
+          {
+            "datetime": "2026-08-13T18:00:00",
+            "venue": "台中 iFG遠雄廣場威秀 6廳"
+          }
+        ]
+      },
+      {
+        "title": "滿城風雨＋專題講座",
+        "runtime": 165,
+        "year": 1974,
+        "sessions": [
+          {
+            "datetime": "2026-08-16T13:00:00",
+            "venue": "台中 iFG遠雄廣場威秀 6廳"
+          }
+        ]
+      },
+      {
+        "title": "麗人劫",
+        "runtime": 109,
+        "year": 1978,
+        "sessions": [
+          {
+            "datetime": "2026-08-10T18:00:00",
+            "venue": "台中 iFG遠雄廣場威秀 6廳"
+          }
+        ]
+      }
+    ]
+  }
